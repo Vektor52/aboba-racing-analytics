@@ -1,15 +1,13 @@
 {
   "meta": {
-    "generated_at": "2026-11-28T21:02:54Z",
+    "generated_at": "2026-11-28T21:39:50Z",
     "refresh_seconds": 10,
     "source": "ACC Race Control live snapshots",
-    "server_count": 4,
-    "online_count": 4,
+    "server_count": 5,
+    "online_count": 5,
     "offline_count": 0,
-    "total_players": 1,
-    "warnings": [
-      "live_1783207500.raw.json: root JSON value is not an object"
-    ]
+    "total_players": 3,
+    "warnings": []
   },
   "servers": [
     {
@@ -63,6 +61,19 @@
       "session_remaining_minutes": 20.0,
       "players": 0,
       "source_updated_at": "2026-11-28T17:57:24.3213731Z"
+    },
+    {
+      "key": "1783207500",
+      "name": "Nordschleife 24",
+      "track_key": "barcelona",
+      "track_name": "Barcelona",
+      "online": true,
+      "server_state": "online",
+      "session_type": "Qualifying",
+      "session_phase": "session",
+      "session_remaining_minutes": 11.0,
+      "players": 2,
+      "source_updated_at": "2026-11-28T20:51:39.2813172Z"
     }
   ]
 }
