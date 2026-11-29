@@ -1,12 +1,12 @@
 {
   "meta": {
-    "generated_at": "2026-11-29T16:43:42Z",
+    "generated_at": "2026-11-29T17:39:50Z",
     "refresh_seconds": 10,
     "source": "ACC Race Control live snapshots",
     "server_count": 5,
-    "online_count": 5,
-    "offline_count": 0,
-    "total_players": 3,
+    "online_count": 3,
+    "offline_count": 2,
+    "total_players": 1,
     "warnings": []
   },
   "servers": [
@@ -18,10 +18,10 @@
       "online": true,
       "server_state": "online",
       "session_type": "Qualifying",
-      "session_phase": "session",
+      "session_phase": "waiting for drivers",
       "session_remaining_minutes": 26.0,
-      "players": 1,
-      "source_updated_at": "2026-11-28T20:29:01.8824804Z"
+      "players": 0,
+      "source_updated_at": "2026-11-29T11:34:37.7484061Z"
     },
     {
       "key": "1780323950",
@@ -30,37 +30,37 @@
       "track_name": "Zolder",
       "online": true,
       "server_state": "online",
-      "session_type": "Practice",
-      "session_phase": "waiting for drivers",
-      "session_remaining_minutes": 0.0,
-      "players": 0,
-      "source_updated_at": "2026-11-28T01:24:50.2276444Z"
+      "session_type": "Qualifying",
+      "session_phase": "session",
+      "session_remaining_minutes": 9.0,
+      "players": 1,
+      "source_updated_at": "2026-11-29T17:27:50.7346038Z"
     },
     {
       "key": "1781810063",
       "name": "Brands Hatch",
       "track_key": "brands_hatch",
       "track_name": "Brands Hatch",
-      "online": true,
-      "server_state": "online",
+      "online": false,
+      "server_state": "not_registered",
       "session_type": "Qualifying",
-      "session_phase": "waiting for drivers",
+      "session_phase": "Unknown",
       "session_remaining_minutes": 0.0,
       "players": 0,
-      "source_updated_at": "2026-11-28T05:07:01.1149614Z"
+      "source_updated_at": "2026-11-29T16:49:47.0634981Z"
     },
     {
       "key": "1782666925",
       "name": "MONZA",
       "track_key": "monza",
       "track_name": "Monza",
-      "online": true,
-      "server_state": "online",
+      "online": false,
+      "server_state": "not_registered",
       "session_type": "Qualifying",
-      "session_phase": "waiting for drivers",
-      "session_remaining_minutes": 20.0,
+      "session_phase": "Unknown",
+      "session_remaining_minutes": 0.0,
       "players": 0,
-      "source_updated_at": "2026-11-28T17:57:24.3213731Z"
+      "source_updated_at": "2026-11-29T16:49:47.7321406Z"
     },
     {
       "key": "1783207500",
@@ -70,10 +70,10 @@
       "online": true,
       "server_state": "online",
       "session_type": "Qualifying",
-      "session_phase": "session",
+      "session_phase": "waiting for drivers",
       "session_remaining_minutes": 11.0,
-      "players": 2,
-      "source_updated_at": "2026-11-28T20:51:39.2813172Z"
+      "players": 0,
+      "source_updated_at": "2026-11-29T10:43:05.8002498Z"
     }
   ]
 }

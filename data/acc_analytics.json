@@ -1,8 +1,8 @@
 {
     "meta": {
-        "generated_at": "2026-11-29 19:43:41",
+        "generated_at": "2026-11-29 20:39:50",
         "activity_window_days": 90,
-        "active_cutoff": "2026-08-31 19:43:41",
+        "active_cutoff": "2026-08-31 20:39:50",
         "data_source": "SQLite",
         "safety_model": "v1_5_laps_penalties_clean_mileage_bonus_legend_ladder",
         "excluded_server_name_parts": [
@@ -25,71 +25,71 @@
         "drivers_inactive": 1523,
         "servers_total": 5,
         "tracks_total": 8,
-        "sessions_total": 1587,
-        "sessions_last_7_days": 28,
+        "sessions_total": 1594,
+        "sessions_last_7_days": 35,
         "new_drivers_last_7_days": 1,
-        "lap_entries_total": 3151,
+        "lap_entries_total": 3152,
         "cars_total": 31,
-        "safety_laps_total": 24315,
+        "safety_laps_total": 24321,
         "safety_penalties_total": 709,
         "trusted_drivers_total": 0,
         "risky_drivers_total": 0,
-        "last_activity": "2026-11-29 12:34:27",
+        "last_activity": "2026-11-29 20:28:04",
         "top_track": "spa",
-        "top_track_sessions": 619,
+        "top_track_sessions": 620,
         "top_car_model": 35,
         "top_car_name": "McLaren 720S GT3 Evo 2023",
-        "top_car_entries": 199
+        "top_car_entries": 200
     },
     "servers": [
         {
             "server_name": "SPA",
-            "sessions_count": 619,
+            "sessions_count": 620,
             "tracks_count": 1,
             "first_seen": "2026-06-04 20:09:24",
-            "last_seen": "2026-11-28 23:29:48"
+            "last_seen": "2026-11-29 19:49:48"
         },
         {
             "server_name": "ZOLDER",
-            "sessions_count": 321,
+            "sessions_count": 324,
             "tracks_count": 1,
             "first_seen": "2026-06-04 20:12:34",
-            "last_seen": "2026-11-26 21:19:49"
+            "last_seen": "2026-11-29 20:28:04"
         },
         {
             "server_name": "Brands Hatch",
-            "sessions_count": 212,
+            "sessions_count": 213,
             "tracks_count": 5,
             "first_seen": "2026-06-18 22:16:39",
-            "last_seen": "2026-11-26 21:19:49"
+            "last_seen": "2026-11-29 19:49:46"
         },
         {
             "server_name": "MONZA",
-            "sessions_count": 271,
+            "sessions_count": 272,
             "tracks_count": 1,
             "first_seen": "2026-06-28 20:19:37",
-            "last_seen": "2026-11-29 12:34:27"
+            "last_seen": "2026-11-29 19:49:47"
         },
         {
             "server_name": "ABOBA RACING Nordschleife GP /VOLGA-RUS/",
-            "sessions_count": 164,
+            "sessions_count": 165,
             "tracks_count": 3,
             "first_seen": "2026-07-05 02:28:57",
-            "last_seen": "2026-11-28 23:52:39"
+            "last_seen": "2026-11-29 19:49:46"
         }
     ],
     "tracks": [
         {
             "track": "barcelona",
-            "sessions_count": 59,
+            "sessions_count": 60,
             "first_seen": "2026-06-18 22:25:30",
-            "last_seen": "2026-11-28 23:52:39"
+            "last_seen": "2026-11-29 19:49:46"
         },
         {
             "track": "brands_hatch",
-            "sessions_count": 172,
+            "sessions_count": 173,
             "first_seen": "2026-06-21 20:49:40",
-            "last_seen": "2026-11-26 21:19:49"
+            "last_seen": "2026-11-29 19:49:46"
         },
         {
             "track": "cota",
@@ -99,9 +99,9 @@
         },
         {
             "track": "monza",
-            "sessions_count": 275,
+            "sessions_count": 276,
             "first_seen": "2026-06-21 20:38:53",
-            "last_seen": "2026-11-29 12:34:27"
+            "last_seen": "2026-11-29 19:49:47"
         },
         {
             "track": "nurburgring",
@@ -117,21 +117,21 @@
         },
         {
             "track": "spa",
-            "sessions_count": 619,
+            "sessions_count": 620,
             "first_seen": "2026-06-04 20:09:24",
-            "last_seen": "2026-11-28 23:29:48"
+            "last_seen": "2026-11-29 19:49:48"
         },
         {
             "track": "zolder",
-            "sessions_count": 321,
+            "sessions_count": 324,
             "first_seen": "2026-06-04 20:12:34",
-            "last_seen": "2026-11-26 21:19:49"
+            "last_seen": "2026-11-29 20:28:04"
         }
     ],
     "activity_summary": {
-        "sessions": 1587,
+        "sessions": 1594,
         "drivers": 226,
-        "laps": 24315,
+        "laps": 24321,
         "servers": 5,
         "tracks": 8,
         "cars": 31,
@@ -1114,110 +1114,110 @@
         },
         {
             "date": "2026-11-29",
-            "sessions": 2,
-            "drivers": 1,
-            "laps": 3,
-            "servers": 1,
-            "tracks": 1,
-            "entries": 1
+            "sessions": 9,
+            "drivers": 2,
+            "laps": 9,
+            "servers": 5,
+            "tracks": 5,
+            "entries": 2
         }
     ],
     "activity_by_server": [
         {
             "server_name": "SPA",
-            "sessions": 619,
+            "sessions": 620,
             "drivers": 888,
             "laps": 12288,
             "tracks": 1,
             "entries": 1659,
             "first_seen": "2026-06-04 20:09:24",
-            "last_seen": "2026-11-28 23:29:48"
+            "last_seen": "2026-11-29 19:49:48"
         },
         {
             "server_name": "ZOLDER",
-            "sessions": 321,
+            "sessions": 324,
             "drivers": 199,
-            "laps": 3455,
+            "laps": 3461,
             "tracks": 1,
-            "entries": 448,
+            "entries": 449,
             "first_seen": "2026-06-04 20:12:34",
-            "last_seen": "2026-11-26 21:19:49"
+            "last_seen": "2026-11-29 20:28:04"
         },
         {
             "server_name": "MONZA",
-            "sessions": 271,
+            "sessions": 272,
             "drivers": 367,
             "laps": 5630,
             "tracks": 1,
             "entries": 694,
             "first_seen": "2026-06-28 20:19:37",
-            "last_seen": "2026-11-29 12:34:27"
+            "last_seen": "2026-11-29 19:49:47"
         },
         {
             "server_name": "Brands Hatch",
-            "sessions": 212,
+            "sessions": 213,
             "drivers": 108,
             "laps": 1910,
             "tracks": 5,
             "entries": 219,
             "first_seen": "2026-06-18 22:16:39",
-            "last_seen": "2026-11-26 21:19:49"
+            "last_seen": "2026-11-29 19:49:46"
         },
         {
             "server_name": "ABOBA RACING Nordschleife GP /VOLGA-RUS/",
-            "sessions": 164,
+            "sessions": 165,
             "drivers": 89,
             "laps": 1032,
             "tracks": 3,
             "entries": 131,
             "first_seen": "2026-07-05 02:28:57",
-            "last_seen": "2026-11-28 23:52:39"
+            "last_seen": "2026-11-29 19:49:46"
         }
     ],
     "activity_by_track": [
         {
             "track": "spa",
-            "sessions": 619,
+            "sessions": 620,
             "drivers": 888,
             "laps": 12288,
             "servers": 1,
             "entries": 1659,
             "best_lap": 136667,
             "best_driver": "Herbert Rikka | RMS",
-            "last_seen": "2026-11-28 23:29:48"
+            "last_seen": "2026-11-29 19:49:48"
         },
         {
             "track": "zolder",
-            "sessions": 321,
+            "sessions": 324,
             "drivers": 199,
-            "laps": 3455,
+            "laps": 3461,
             "servers": 1,
-            "entries": 448,
+            "entries": 449,
             "best_lap": 88797,
             "best_driver": "Fernando Andrade",
-            "last_seen": "2026-11-26 21:19:49"
+            "last_seen": "2026-11-29 20:28:04"
         },
         {
             "track": "monza",
-            "sessions": 275,
+            "sessions": 276,
             "drivers": 367,
             "laps": 5630,
             "servers": 2,
             "entries": 694,
             "best_lap": 107127,
             "best_driver": "Wolfgang Straub",
-            "last_seen": "2026-11-29 12:34:27"
+            "last_seen": "2026-11-29 19:49:47"
         },
         {
             "track": "brands_hatch",
-            "sessions": 172,
+            "sessions": 173,
             "drivers": 89,
             "laps": 1678,
             "servers": 1,
             "entries": 187,
             "best_lap": 83802,
             "best_driver": "Isaac Melvatron",
-            "last_seen": "2026-11-26 21:19:49"
+            "last_seen": "2026-11-29 19:49:46"
         },
         {
             "track": "nurburgring_24h",
@@ -1232,14 +1232,14 @@
         },
         {
             "track": "barcelona",
-            "sessions": 59,
+            "sessions": 60,
             "drivers": 43,
             "laps": 559,
             "servers": 2,
             "entries": 71,
             "best_lap": 105380,
             "best_driver": "Jakub Piskulla",
-            "last_seen": "2026-11-28 23:52:39"
+            "last_seen": "2026-11-29 19:49:46"
         },
         {
             "track": "nurburgring",
@@ -1267,8 +1267,8 @@
     "activity_by_session_type": [
         {
             "session_type": "Practice",
-            "sessions": 52,
-            "entries": 111,
+            "sessions": 53,
+            "entries": 112,
             "drivers": 62,
             "best_lap": 87940
         },
@@ -1305,8 +1305,8 @@
         {
             "car_model": 35,
             "car_name": "McLaren 720S GT3 Evo 2023",
-            "entries": 829,
-            "sessions": 450,
+            "entries": 830,
+            "sessions": 451,
             "drivers": 373,
             "tracks": 7,
             "best_lap": 83802
@@ -2571,9 +2571,9 @@
             "weekday_number": 0,
             "weekday": "Sunday",
             "hour": 19,
-            "sessions": 10,
-            "servers": 2,
-            "tracks": 2
+            "sessions": 15,
+            "servers": 5,
+            "tracks": 5
         },
         {
             "weekday_number": 1,
@@ -2627,7 +2627,7 @@
             "weekday_number": 0,
             "weekday": "Sunday",
             "hour": 20,
-            "sessions": 28,
+            "sessions": 30,
             "servers": 5,
             "tracks": 5
         },
@@ -2812,6 +2812,18 @@
             "laps": 3,
             "best_lap": 112757,
             "best_driver": "Ilya Zalupin"
+        },
+        {
+            "date": "2026-11-29",
+            "server_name": "ZOLDER",
+            "track": "zolder",
+            "session_type": "Practice",
+            "sessions": 1,
+            "entries": 1,
+            "drivers": 1,
+            "laps": 6,
+            "best_lap": 91777,
+            "best_driver": "Sergey Guk"
         },
         {
             "date": "2026-11-28",
@@ -7306,14 +7318,14 @@
         {
             "driver": "Sergey Guk",
             "first_seen": "2026-06-14 23:12:32",
-            "last_seen": "2026-11-28 23:52:39",
-            "days_since_last_seen": 1,
+            "last_seen": "2026-11-29 20:28:04",
+            "days_since_last_seen": 0,
             "active": true,
-            "sessions_count": 140,
+            "sessions_count": 141,
             "tracks_count": 6,
             "servers_count": 5,
             "cars_count": 7,
-            "entries_count": 142
+            "entries_count": 143
         },
         {
             "driver": "Vitor NINAS",
@@ -25678,8 +25690,8 @@
             "server_name": "MONZA",
             "session_date": "2026-07-03 22:59:02",
             "active_driver": true,
-            "driver_last_seen": "2026-11-28 23:52:39",
-            "driver_days_since_last_seen": 1
+            "driver_last_seen": "2026-11-29 20:28:04",
+            "driver_days_since_last_seen": 0
         },
         {
             "track": "nurburgring",
@@ -25694,8 +25706,8 @@
             "server_name": "ABOBA RACING Nordschleife GP /VOLGA-RUS/",
             "session_date": "2026-08-07 23:40:09",
             "active_driver": true,
-            "driver_last_seen": "2026-11-28 23:52:39",
-            "driver_days_since_last_seen": 1
+            "driver_last_seen": "2026-11-29 20:28:04",
+            "driver_days_since_last_seen": 0
         },
         {
             "track": "spa",
@@ -25853,13 +25865,13 @@
             "driver": "Sergey Guk",
             "active": true,
             "first_seen": "2026-06-14 23:12:32",
-            "last_seen": "2026-11-28 23:52:39",
-            "days_since_last_seen": 1,
-            "sessions_count": 140,
+            "last_seen": "2026-11-29 20:28:04",
+            "days_since_last_seen": 0,
+            "sessions_count": 141,
             "tracks_count": 6,
             "servers_count": 5,
             "cars_count": 7,
-            "entries_count": 142,
+            "entries_count": 143,
             "best_lap": 85687,
             "best_track": "brands_hatch",
             "best_session": "R1",
@@ -57537,16 +57549,16 @@
             "driver": "Sergey Guk",
             "active": true,
             "first_seen": "2026-06-14 23:12:32",
-            "last_seen": "2026-11-28 23:52:39",
-            "days_since_last_seen": 1,
-            "sessions_count": 140,
+            "last_seen": "2026-11-29 20:28:04",
+            "days_since_last_seen": 0,
+            "sessions_count": 141,
             "tracks_count": 6,
             "servers_count": 5,
             "cars_count": 7,
-            "entries_count": 142,
-            "total_laps": 1179,
-            "valid_laps": 506,
-            "invalid_laps": 673,
+            "entries_count": 143,
+            "total_laps": 1185,
+            "valid_laps": 511,
+            "invalid_laps": 674,
             "best_lap": 85687,
             "best_track": "brands_hatch",
             "best_session": "R1",
@@ -57633,7 +57645,7 @@
                 {
                     "car_model": 35,
                     "car_name": "McLaren 720S GT3 Evo 2023",
-                    "entries": 84,
+                    "entries": 85,
                     "tracks": 5,
                     "best_lap": 85687,
                     "best_track": "brands_hatch"
@@ -57690,9 +57702,9 @@
             "server_usage": [
                 {
                     "server_name": "ZOLDER",
-                    "entries": 55,
+                    "entries": 56,
                     "tracks": 1,
-                    "last_seen": "2026-08-19 22:35:38"
+                    "last_seen": "2026-11-29 20:28:04"
                 },
                 {
                     "server_name": "SPA",
@@ -57743,7 +57755,7 @@
                 },
                 {
                     "session": "Practice",
-                    "entries": 16,
+                    "entries": 17,
                     "best_lap": 90910
                 },
                 {
@@ -158989,11 +159001,11 @@
             "car_model": 35,
             "car_name": "McLaren 720S GT3 Evo 2023",
             "drivers": 5,
-            "entries": 199,
+            "entries": 200,
             "best_lap": 84940,
             "best_driver": "Ekaterina Brysina",
             "best_track": "brands_hatch",
-            "avg_lap": 114142
+            "avg_lap": 114030
         },
         {
             "car_model": 14,
@@ -159141,11 +159153,11 @@
             "car_model": 35,
             "car_name": "McLaren 720S GT3 Evo 2023",
             "drivers": 373,
-            "entries": 829,
+            "entries": 830,
             "best_lap": 83802,
             "best_driver": "Isaac Melvatron",
             "best_track": "brands_hatch",
-            "avg_lap": 130574
+            "avg_lap": 130527
         },
         {
             "car_model": 21,
@@ -159450,6 +159462,26 @@
     ],
     "active_safety_rating": [
         {
+            "driver": "Sergey Guk",
+            "safety_score": 84.2,
+            "grade": "B",
+            "confidence": "very_low",
+            "total_laps": 16,
+            "valid_laps": 11,
+            "invalid_laps": 5,
+            "valid_lap_ratio": 0.688,
+            "penalties_count": 0,
+            "post_race_penalties_count": 0,
+            "invalid_laps_per_100": 31.25,
+            "penalties_per_100": 0.0,
+            "post_race_penalties_per_100": 0.0,
+            "sessions_count": 4,
+            "tracks_count": 3,
+            "servers_count": 3,
+            "first_seen": "2026-11-28 22:24:02",
+            "last_seen": "2026-11-29 20:28:04"
+        },
+        {
             "driver": "Andrei D1ver",
             "safety_score": 80.0,
             "grade": "B",
@@ -159468,26 +159500,6 @@
             "servers_count": 1,
             "first_seen": "2026-09-15 17:40:05",
             "last_seen": "2026-09-15 17:40:05"
-        },
-        {
-            "driver": "Sergey Guk",
-            "safety_score": 78.0,
-            "grade": "B",
-            "confidence": "very_low",
-            "total_laps": 10,
-            "valid_laps": 6,
-            "invalid_laps": 4,
-            "valid_lap_ratio": 0.6,
-            "penalties_count": 0,
-            "post_race_penalties_count": 0,
-            "invalid_laps_per_100": 40.0,
-            "penalties_per_100": 0.0,
-            "post_race_penalties_per_100": 0.0,
-            "sessions_count": 3,
-            "tracks_count": 2,
-            "servers_count": 2,
-            "first_seen": "2026-11-28 22:24:02",
-            "last_seen": "2026-11-28 23:52:39"
         },
         {
             "driver": "Vitor NINAS",
@@ -192473,23 +192485,23 @@
         },
         {
             "driver": "Sergey Guk",
-            "safety_score": 29.5,
+            "safety_score": 29.8,
             "grade": "D",
             "confidence": "server_legend 🏆",
-            "total_laps": 1179,
-            "valid_laps": 506,
-            "invalid_laps": 673,
-            "valid_lap_ratio": 0.429,
+            "total_laps": 1185,
+            "valid_laps": 511,
+            "invalid_laps": 674,
+            "valid_lap_ratio": 0.431,
             "penalties_count": 62,
             "post_race_penalties_count": 3,
-            "invalid_laps_per_100": 57.08,
-            "penalties_per_100": 5.26,
+            "invalid_laps_per_100": 56.88,
+            "penalties_per_100": 5.23,
             "post_race_penalties_per_100": 0.25,
-            "sessions_count": 175,
+            "sessions_count": 176,
             "tracks_count": 7,
             "servers_count": 5,
             "first_seen": "2026-06-14 23:12:32",
-            "last_seen": "2026-11-28 23:52:39"
+            "last_seen": "2026-11-29 20:28:04"
         },
         {
             "driver": "moska cojonera",
