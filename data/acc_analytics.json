@@ -1,8 +1,8 @@
 {
     "meta": {
-        "generated_at": "2026-12-03 16:39:49",
+        "generated_at": "2026-12-03 17:39:50",
         "activity_window_days": 90,
-        "active_cutoff": "2026-09-04 16:39:49",
+        "active_cutoff": "2026-09-04 17:39:50",
         "data_source": "SQLite",
         "safety_model": "v1_5_laps_penalties_clean_mileage_bonus_legend_ladder",
         "excluded_server_name_parts": [
@@ -21,12 +21,12 @@
     },
     "site_stats": {
         "drivers_total": 1537,
-        "drivers_active": 9,
-        "drivers_inactive": 1528,
+        "drivers_active": 8,
+        "drivers_inactive": 1529,
         "servers_total": 5,
         "tracks_total": 8,
-        "sessions_total": 1598,
-        "sessions_last_7_days": 29,
+        "sessions_total": 1599,
+        "sessions_last_7_days": 30,
         "new_drivers_last_7_days": 1,
         "lap_entries_total": 3152,
         "cars_total": 31,
@@ -34,7 +34,7 @@
         "safety_penalties_total": 709,
         "trusted_drivers_total": 0,
         "risky_drivers_total": 0,
-        "last_activity": "2026-12-02 23:06:14",
+        "last_activity": "2026-12-03 16:48:23",
         "top_track": "spa",
         "top_track_sessions": 621,
         "top_car_model": 35,
@@ -65,10 +65,10 @@
         },
         {
             "server_name": "MONZA",
-            "sessions_count": 273,
+            "sessions_count": 274,
             "tracks_count": 1,
             "first_seen": "2026-06-28 20:19:37",
-            "last_seen": "2026-12-02 23:06:14"
+            "last_seen": "2026-12-03 16:48:23"
         },
         {
             "server_name": "ABOBA RACING Nordschleife GP /VOLGA-RUS/",
@@ -99,9 +99,9 @@
         },
         {
             "track": "monza",
-            "sessions_count": 277,
+            "sessions_count": 278,
             "first_seen": "2026-06-21 20:38:53",
-            "last_seen": "2026-12-02 23:06:14"
+            "last_seen": "2026-12-03 16:48:23"
         },
         {
             "track": "nurburgring",
@@ -129,15 +129,15 @@
         }
     ],
     "activity_summary": {
-        "sessions": 1598,
+        "sessions": 1599,
         "drivers": 226,
         "laps": 24321,
         "servers": 5,
         "tracks": 8,
         "cars": 31,
-        "active_days": 111,
+        "active_days": 112,
         "first_activity": "2026-06-04",
-        "last_activity": "2026-12-02"
+        "last_activity": "2026-12-03"
     },
     "activity_by_date": [
         {
@@ -1138,6 +1138,15 @@
             "servers": 1,
             "tracks": 1,
             "entries": 0
+        },
+        {
+            "date": "2026-12-03",
+            "sessions": 1,
+            "drivers": 0,
+            "laps": 0,
+            "servers": 1,
+            "tracks": 1,
+            "entries": 0
         }
     ],
     "activity_by_server": [
@@ -1163,13 +1172,13 @@
         },
         {
             "server_name": "MONZA",
-            "sessions": 273,
+            "sessions": 274,
             "drivers": 367,
             "laps": 5630,
             "tracks": 1,
             "entries": 694,
             "first_seen": "2026-06-28 20:19:37",
-            "last_seen": "2026-12-02 23:06:14"
+            "last_seen": "2026-12-03 16:48:23"
         },
         {
             "server_name": "Brands Hatch",
@@ -1217,14 +1226,14 @@
         },
         {
             "track": "monza",
-            "sessions": 277,
+            "sessions": 278,
             "drivers": 367,
             "laps": 5630,
             "servers": 2,
             "entries": 694,
             "best_lap": 107127,
             "best_driver": "Wolfgang Straub",
-            "last_seen": "2026-12-02 23:06:14"
+            "last_seen": "2026-12-03 16:48:23"
         },
         {
             "track": "brands_hatch",
@@ -2397,7 +2406,7 @@
             "weekday_number": 4,
             "weekday": "Thursday",
             "hour": 16,
-            "sessions": 6,
+            "sessions": 7,
             "servers": 2,
             "tracks": 2
         },
@@ -7296,18 +7305,6 @@
             "servers_count": 5,
             "cars_count": 7,
             "entries_count": 143
-        },
-        {
-            "driver": "Далбаебнатрассе Талибосакунели",
-            "first_seen": "2026-09-04 17:00:00",
-            "last_seen": "2026-09-04 17:00:00",
-            "days_since_last_seen": 90,
-            "active": true,
-            "sessions_count": 1,
-            "tracks_count": 1,
-            "servers_count": 1,
-            "cars_count": 1,
-            "entries_count": 1
         },
         {
             "driver": "- Piinu",
@@ -25022,6 +25019,18 @@
             "entries_count": 1
         },
         {
+            "driver": "Далбаебнатрассе Талибосакунели",
+            "first_seen": "2026-09-04 17:00:00",
+            "last_seen": "2026-09-04 17:00:00",
+            "days_since_last_seen": 90,
+            "active": false,
+            "sessions_count": 1,
+            "tracks_count": 1,
+            "servers_count": 1,
+            "cars_count": 1,
+            "entries_count": 1
+        },
+        {
             "driver": "Данила Лыков",
             "first_seen": "2026-07-21 16:23:00",
             "last_seen": "2026-07-21 16:23:00",
@@ -25998,26 +26007,6 @@
             "favorite_track": "monza",
             "favorite_car_model": 7,
             "favorite_car_name": "BMW M6 GT3"
-        },
-        {
-            "driver": "Далбаебнатрассе Талибосакунели",
-            "active": true,
-            "first_seen": "2026-09-04 17:00:00",
-            "last_seen": "2026-09-04 17:00:00",
-            "days_since_last_seen": 90,
-            "sessions_count": 1,
-            "tracks_count": 1,
-            "servers_count": 1,
-            "cars_count": 1,
-            "entries_count": 1,
-            "best_lap": 116072,
-            "best_track": "barcelona",
-            "best_session": "Qualifying",
-            "best_car_model": 20,
-            "best_car_name": "AMR V8 Vantage (2019)",
-            "favorite_track": "barcelona",
-            "favorite_car_model": 20,
-            "favorite_car_name": "AMR V8 Vantage (2019)"
         },
         {
             "driver": "Alexander Belsky",
@@ -38638,6 +38627,26 @@
             "favorite_track": "barcelona",
             "favorite_car_model": 23,
             "favorite_car_name": "Porsche 911 II GT3 R (2019)"
+        },
+        {
+            "driver": "Далбаебнатрассе Талибосакунели",
+            "active": false,
+            "first_seen": "2026-09-04 17:00:00",
+            "last_seen": "2026-09-04 17:00:00",
+            "days_since_last_seen": 90,
+            "sessions_count": 1,
+            "tracks_count": 1,
+            "servers_count": 1,
+            "cars_count": 1,
+            "entries_count": 1,
+            "best_lap": 116072,
+            "best_track": "barcelona",
+            "best_session": "Qualifying",
+            "best_car_model": 20,
+            "best_car_name": "AMR V8 Vantage (2019)",
+            "favorite_track": "barcelona",
+            "favorite_car_model": 20,
+            "favorite_car_name": "AMR V8 Vantage (2019)"
         },
         {
             "driver": "Александр Белогубов",
@@ -57506,68 +57515,6 @@
                     "session": "R2",
                     "entries": 8,
                     "best_lap": 86090
-                }
-            ]
-        },
-        {
-            "driver": "Далбаебнатрассе Талибосакунели",
-            "active": true,
-            "first_seen": "2026-09-04 17:00:00",
-            "last_seen": "2026-09-04 17:00:00",
-            "days_since_last_seen": 90,
-            "sessions_count": 1,
-            "tracks_count": 1,
-            "servers_count": 1,
-            "cars_count": 1,
-            "entries_count": 1,
-            "total_laps": 3,
-            "valid_laps": 1,
-            "invalid_laps": 2,
-            "best_lap": 116072,
-            "best_track": "barcelona",
-            "best_session": "Qualifying",
-            "best_car_model": 20,
-            "best_car_name": "AMR V8 Vantage (2019)",
-            "favorite_track": "barcelona",
-            "favorite_car_model": 20,
-            "favorite_car_name": "AMR V8 Vantage (2019)",
-            "track_bests": [
-                {
-                    "track": "barcelona",
-                    "best_lap": 116072,
-                    "sector1": 33965,
-                    "sector2": 44227,
-                    "sector3": 37880,
-                    "car_model": 20,
-                    "car_name": "AMR V8 Vantage (2019)",
-                    "session": "Qualifying",
-                    "server_name": "ABOBA RACING BARCELONA /VOLGA-RUS/",
-                    "session_date": "2026-09-04 17:00:00"
-                }
-            ],
-            "car_usage": [
-                {
-                    "car_model": 20,
-                    "car_name": "AMR V8 Vantage (2019)",
-                    "entries": 1,
-                    "tracks": 1,
-                    "best_lap": 116072,
-                    "best_track": "barcelona"
-                }
-            ],
-            "server_usage": [
-                {
-                    "server_name": "ABOBA RACING BARCELONA /VOLGA-RUS/",
-                    "entries": 1,
-                    "tracks": 1,
-                    "last_seen": "2026-09-04 17:00:00"
-                }
-            ],
-            "session_types": [
-                {
-                    "session": "Qualifying",
-                    "entries": 1,
-                    "best_lap": 116072
                 }
             ]
         },
@@ -155585,6 +155532,68 @@
             ]
         },
         {
+            "driver": "Далбаебнатрассе Талибосакунели",
+            "active": false,
+            "first_seen": "2026-09-04 17:00:00",
+            "last_seen": "2026-09-04 17:00:00",
+            "days_since_last_seen": 90,
+            "sessions_count": 1,
+            "tracks_count": 1,
+            "servers_count": 1,
+            "cars_count": 1,
+            "entries_count": 1,
+            "total_laps": 3,
+            "valid_laps": 1,
+            "invalid_laps": 2,
+            "best_lap": 116072,
+            "best_track": "barcelona",
+            "best_session": "Qualifying",
+            "best_car_model": 20,
+            "best_car_name": "AMR V8 Vantage (2019)",
+            "favorite_track": "barcelona",
+            "favorite_car_model": 20,
+            "favorite_car_name": "AMR V8 Vantage (2019)",
+            "track_bests": [
+                {
+                    "track": "barcelona",
+                    "best_lap": 116072,
+                    "sector1": 33965,
+                    "sector2": 44227,
+                    "sector3": 37880,
+                    "car_model": 20,
+                    "car_name": "AMR V8 Vantage (2019)",
+                    "session": "Qualifying",
+                    "server_name": "ABOBA RACING BARCELONA /VOLGA-RUS/",
+                    "session_date": "2026-09-04 17:00:00"
+                }
+            ],
+            "car_usage": [
+                {
+                    "car_model": 20,
+                    "car_name": "AMR V8 Vantage (2019)",
+                    "entries": 1,
+                    "tracks": 1,
+                    "best_lap": 116072,
+                    "best_track": "barcelona"
+                }
+            ],
+            "server_usage": [
+                {
+                    "server_name": "ABOBA RACING BARCELONA /VOLGA-RUS/",
+                    "entries": 1,
+                    "tracks": 1,
+                    "last_seen": "2026-09-04 17:00:00"
+                }
+            ],
+            "session_types": [
+                {
+                    "session": "Qualifying",
+                    "entries": 1,
+                    "best_lap": 116072
+                }
+            ]
+        },
+        {
             "driver": "Данила Лыков",
             "active": false,
             "first_seen": "2026-07-21 16:23:00",
@@ -159138,12 +159147,12 @@
         {
             "car_model": 20,
             "car_name": "AMR V8 Vantage (2019)",
-            "drivers": 2,
-            "entries": 2,
+            "drivers": 1,
+            "entries": 1,
             "best_lap": 111022,
             "best_driver": "Paul Competizionov",
             "best_track": "barcelona",
-            "avg_lap": 113547
+            "avg_lap": 111022
         },
         {
             "car_model": 7,
@@ -159558,26 +159567,6 @@
             "servers_count": 1,
             "first_seen": "2026-11-29 12:24:29",
             "last_seen": "2026-11-29 12:34:27"
-        },
-        {
-            "driver": "Далбаебнатрассе Талибосакунели",
-            "safety_score": 60.0,
-            "grade": "C",
-            "confidence": "very_low",
-            "total_laps": 3,
-            "valid_laps": 1,
-            "invalid_laps": 2,
-            "valid_lap_ratio": 0.333,
-            "penalties_count": 0,
-            "post_race_penalties_count": 0,
-            "invalid_laps_per_100": 66.67,
-            "penalties_per_100": 0.0,
-            "post_race_penalties_per_100": 0.0,
-            "sessions_count": 1,
-            "tracks_count": 1,
-            "servers_count": 1,
-            "first_seen": "2026-09-04 17:00:00",
-            "last_seen": "2026-09-04 17:00:00"
         },
         {
             "driver": "Alexander Belsky",
