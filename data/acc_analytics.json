@@ -1,8 +1,8 @@
 {
     "meta": {
-        "generated_at": "2026-12-03 20:39:49",
+        "generated_at": "2026-12-03 21:39:57",
         "activity_window_days": 90,
-        "active_cutoff": "2026-09-04 20:39:49",
+        "active_cutoff": "2026-09-04 21:39:57",
         "data_source": "SQLite",
         "safety_model": "v1_5_laps_penalties_clean_mileage_bonus_legend_ladder",
         "excluded_server_name_parts": [
@@ -20,34 +20,34 @@
         "privacy": "steam_id_server_id_and_local_paths_removed"
     },
     "site_stats": {
-        "drivers_total": 1537,
-        "drivers_active": 8,
+        "drivers_total": 1539,
+        "drivers_active": 10,
         "drivers_inactive": 1529,
         "servers_total": 5,
         "tracks_total": 8,
-        "sessions_total": 1600,
-        "sessions_last_7_days": 29,
-        "new_drivers_last_7_days": 1,
-        "lap_entries_total": 3152,
+        "sessions_total": 1602,
+        "sessions_last_7_days": 26,
+        "new_drivers_last_7_days": 3,
+        "lap_entries_total": 3154,
         "cars_total": 31,
-        "safety_laps_total": 24321,
+        "safety_laps_total": 24327,
         "safety_penalties_total": 709,
         "trusted_drivers_total": 0,
         "risky_drivers_total": 0,
-        "last_activity": "2026-12-03 20:23:48",
+        "last_activity": "2026-12-03 20:58:18",
         "top_track": "spa",
-        "top_track_sessions": 622,
+        "top_track_sessions": 624,
         "top_car_model": 35,
         "top_car_name": "McLaren 720S GT3 Evo 2023",
-        "top_car_entries": 199
+        "top_car_entries": 200
     },
     "servers": [
         {
             "server_name": "SPA",
-            "sessions_count": 622,
+            "sessions_count": 624,
             "tracks_count": 1,
             "first_seen": "2026-06-04 20:09:24",
-            "last_seen": "2026-12-03 20:23:48"
+            "last_seen": "2026-12-03 20:58:18"
         },
         {
             "server_name": "ZOLDER",
@@ -117,9 +117,9 @@
         },
         {
             "track": "spa",
-            "sessions_count": 622,
+            "sessions_count": 624,
             "first_seen": "2026-06-04 20:09:24",
-            "last_seen": "2026-12-03 20:23:48"
+            "last_seen": "2026-12-03 20:58:18"
         },
         {
             "track": "zolder",
@@ -129,9 +129,9 @@
         }
     ],
     "activity_summary": {
-        "sessions": 1600,
+        "sessions": 1602,
         "drivers": 226,
-        "laps": 24321,
+        "laps": 24327,
         "servers": 5,
         "tracks": 8,
         "cars": 31,
@@ -1141,24 +1141,24 @@
         },
         {
             "date": "2026-12-03",
-            "sessions": 2,
-            "drivers": 0,
-            "laps": 0,
+            "sessions": 4,
+            "drivers": 2,
+            "laps": 6,
             "servers": 2,
             "tracks": 2,
-            "entries": 0
+            "entries": 2
         }
     ],
     "activity_by_server": [
         {
             "server_name": "SPA",
-            "sessions": 622,
-            "drivers": 888,
-            "laps": 12288,
+            "sessions": 624,
+            "drivers": 890,
+            "laps": 12294,
             "tracks": 1,
-            "entries": 1659,
+            "entries": 1661,
             "first_seen": "2026-06-04 20:09:24",
-            "last_seen": "2026-12-03 20:23:48"
+            "last_seen": "2026-12-03 20:58:18"
         },
         {
             "server_name": "ZOLDER",
@@ -1204,14 +1204,14 @@
     "activity_by_track": [
         {
             "track": "spa",
-            "sessions": 622,
-            "drivers": 888,
-            "laps": 12288,
+            "sessions": 624,
+            "drivers": 890,
+            "laps": 12294,
             "servers": 1,
-            "entries": 1659,
+            "entries": 1661,
             "best_lap": 136667,
             "best_driver": "Herbert Rikka | RMS",
-            "last_seen": "2026-12-03 20:23:48"
+            "last_seen": "2026-12-03 20:58:18"
         },
         {
             "track": "zolder",
@@ -1301,9 +1301,9 @@
         },
         {
             "session_type": "Qualifying",
-            "sessions": 429,
-            "entries": 1343,
-            "drivers": 951,
+            "sessions": 430,
+            "entries": 1345,
+            "drivers": 953,
             "best_lap": 84185
         },
         {
@@ -1332,18 +1332,18 @@
         {
             "car_model": 35,
             "car_name": "McLaren 720S GT3 Evo 2023",
-            "entries": 830,
-            "sessions": 451,
-            "drivers": 373,
+            "entries": 831,
+            "sessions": 452,
+            "drivers": 374,
             "tracks": 7,
             "best_lap": 83802
         },
         {
             "car_model": 30,
             "car_name": "BMW M4 GT3",
-            "entries": 535,
-            "sessions": 315,
-            "drivers": 269,
+            "entries": 536,
+            "sessions": 316,
+            "drivers": 270,
             "tracks": 7,
             "best_lap": 84355
         },
@@ -2630,7 +2630,7 @@
             "weekday_number": 4,
             "weekday": "Thursday",
             "hour": 20,
-            "sessions": 25,
+            "sessions": 27,
             "servers": 4,
             "tracks": 4
         },
@@ -2828,6 +2828,18 @@
         }
     ],
     "activity_detail": [
+        {
+            "date": "2026-12-03",
+            "server_name": "SPA",
+            "track": "spa",
+            "session_type": "Qualifying",
+            "sessions": 1,
+            "entries": 2,
+            "drivers": 2,
+            "laps": 6,
+            "best_lap": 144717,
+            "best_driver": "Shik GlavaMira"
+        },
         {
             "date": "2026-11-29",
             "server_name": "MONZA",
@@ -7305,6 +7317,30 @@
             "servers_count": 5,
             "cars_count": 7,
             "entries_count": 143
+        },
+        {
+            "driver": "Shik GlavaMira",
+            "first_seen": "2026-12-03 20:57:18",
+            "last_seen": "2026-12-03 20:57:18",
+            "days_since_last_seen": 0,
+            "active": true,
+            "sessions_count": 1,
+            "tracks_count": 1,
+            "servers_count": 1,
+            "cars_count": 1,
+            "entries_count": 1
+        },
+        {
+            "driver": "Vladimir Zuev",
+            "first_seen": "2026-12-03 20:57:18",
+            "last_seen": "2026-12-03 20:57:18",
+            "days_since_last_seen": 0,
+            "active": true,
+            "sessions_count": 1,
+            "tracks_count": 1,
+            "servers_count": 1,
+            "cars_count": 1,
+            "entries_count": 1
         },
         {
             "driver": "- Piinu",
@@ -26009,6 +26045,26 @@
             "favorite_car_name": "BMW M6 GT3"
         },
         {
+            "driver": "Shik GlavaMira",
+            "active": true,
+            "first_seen": "2026-12-03 20:57:18",
+            "last_seen": "2026-12-03 20:57:18",
+            "days_since_last_seen": 0,
+            "sessions_count": 1,
+            "tracks_count": 1,
+            "servers_count": 1,
+            "cars_count": 1,
+            "entries_count": 1,
+            "best_lap": 144717,
+            "best_track": "spa",
+            "best_session": "Qualifying",
+            "best_car_model": 30,
+            "best_car_name": "BMW M4 GT3",
+            "favorite_track": "spa",
+            "favorite_car_model": 30,
+            "favorite_car_name": "BMW M4 GT3"
+        },
+        {
             "driver": "Alexander Belsky",
             "active": true,
             "first_seen": "2026-09-14 14:29:56",
@@ -26025,6 +26081,26 @@
             "best_car_model": 35,
             "best_car_name": "McLaren 720S GT3 Evo 2023",
             "favorite_track": "brands_hatch",
+            "favorite_car_model": 35,
+            "favorite_car_name": "McLaren 720S GT3 Evo 2023"
+        },
+        {
+            "driver": "Vladimir Zuev",
+            "active": true,
+            "first_seen": "2026-12-03 20:57:18",
+            "last_seen": "2026-12-03 20:57:18",
+            "days_since_last_seen": 0,
+            "sessions_count": 1,
+            "tracks_count": 1,
+            "servers_count": 1,
+            "cars_count": 1,
+            "entries_count": 1,
+            "best_lap": 148562,
+            "best_track": "spa",
+            "best_session": "Qualifying",
+            "best_car_model": 35,
+            "best_car_name": "McLaren 720S GT3 Evo 2023",
+            "favorite_track": "spa",
             "favorite_car_model": 35,
             "favorite_car_name": "McLaren 720S GT3 Evo 2023"
         },
@@ -57515,6 +57591,130 @@
                     "session": "R2",
                     "entries": 8,
                     "best_lap": 86090
+                }
+            ]
+        },
+        {
+            "driver": "Shik GlavaMira",
+            "active": true,
+            "first_seen": "2026-12-03 20:57:18",
+            "last_seen": "2026-12-03 20:57:18",
+            "days_since_last_seen": 0,
+            "sessions_count": 1,
+            "tracks_count": 1,
+            "servers_count": 1,
+            "cars_count": 1,
+            "entries_count": 1,
+            "total_laps": 2,
+            "valid_laps": 1,
+            "invalid_laps": 1,
+            "best_lap": 144717,
+            "best_track": "spa",
+            "best_session": "Qualifying",
+            "best_car_model": 30,
+            "best_car_name": "BMW M4 GT3",
+            "favorite_track": "spa",
+            "favorite_car_model": 30,
+            "favorite_car_name": "BMW M4 GT3",
+            "track_bests": [
+                {
+                    "track": "spa",
+                    "best_lap": 144717,
+                    "sector1": 42237,
+                    "sector2": 64440,
+                    "sector3": 38040,
+                    "car_model": 30,
+                    "car_name": "BMW M4 GT3",
+                    "session": "Qualifying",
+                    "server_name": "SPA",
+                    "session_date": "2026-12-03 20:57:18"
+                }
+            ],
+            "car_usage": [
+                {
+                    "car_model": 30,
+                    "car_name": "BMW M4 GT3",
+                    "entries": 1,
+                    "tracks": 1,
+                    "best_lap": 144717,
+                    "best_track": "spa"
+                }
+            ],
+            "server_usage": [
+                {
+                    "server_name": "SPA",
+                    "entries": 1,
+                    "tracks": 1,
+                    "last_seen": "2026-12-03 20:57:18"
+                }
+            ],
+            "session_types": [
+                {
+                    "session": "Qualifying",
+                    "entries": 1,
+                    "best_lap": 144717
+                }
+            ]
+        },
+        {
+            "driver": "Vladimir Zuev",
+            "active": true,
+            "first_seen": "2026-12-03 20:57:18",
+            "last_seen": "2026-12-03 20:57:18",
+            "days_since_last_seen": 0,
+            "sessions_count": 1,
+            "tracks_count": 1,
+            "servers_count": 1,
+            "cars_count": 1,
+            "entries_count": 1,
+            "total_laps": 4,
+            "valid_laps": 1,
+            "invalid_laps": 3,
+            "best_lap": 148562,
+            "best_track": "spa",
+            "best_session": "Qualifying",
+            "best_car_model": 35,
+            "best_car_name": "McLaren 720S GT3 Evo 2023",
+            "favorite_track": "spa",
+            "favorite_car_model": 35,
+            "favorite_car_name": "McLaren 720S GT3 Evo 2023",
+            "track_bests": [
+                {
+                    "track": "spa",
+                    "best_lap": 148562,
+                    "sector1": 43032,
+                    "sector2": 66042,
+                    "sector3": 39487,
+                    "car_model": 35,
+                    "car_name": "McLaren 720S GT3 Evo 2023",
+                    "session": "Qualifying",
+                    "server_name": "SPA",
+                    "session_date": "2026-12-03 20:57:18"
+                }
+            ],
+            "car_usage": [
+                {
+                    "car_model": 35,
+                    "car_name": "McLaren 720S GT3 Evo 2023",
+                    "entries": 1,
+                    "tracks": 1,
+                    "best_lap": 148562,
+                    "best_track": "spa"
+                }
+            ],
+            "server_usage": [
+                {
+                    "server_name": "SPA",
+                    "entries": 1,
+                    "tracks": 1,
+                    "last_seen": "2026-12-03 20:57:18"
+                }
+            ],
+            "session_types": [
+                {
+                    "session": "Qualifying",
+                    "entries": 1,
+                    "best_lap": 148562
                 }
             ]
         },
@@ -159027,12 +159227,12 @@
         {
             "car_model": 35,
             "car_name": "McLaren 720S GT3 Evo 2023",
-            "drivers": 4,
-            "entries": 199,
+            "drivers": 5,
+            "entries": 200,
             "best_lap": 84940,
             "best_driver": "Ekaterina Brysina",
             "best_track": "brands_hatch",
-            "avg_lap": 114107
+            "avg_lap": 114279
         },
         {
             "car_model": 14,
@@ -159067,12 +159267,12 @@
         {
             "car_model": 30,
             "car_name": "BMW M4 GT3",
-            "drivers": 2,
-            "entries": 27,
+            "drivers": 3,
+            "entries": 28,
             "best_lap": 90630,
             "best_driver": "Sergey Guk",
             "best_track": "brands_hatch",
-            "avg_lap": 138168
+            "avg_lap": 138402
         },
         {
             "car_model": 34,
@@ -159179,12 +159379,12 @@
         {
             "car_model": 35,
             "car_name": "McLaren 720S GT3 Evo 2023",
-            "drivers": 373,
-            "entries": 830,
+            "drivers": 374,
+            "entries": 831,
             "best_lap": 83802,
             "best_driver": "Isaac Melvatron",
             "best_track": "brands_hatch",
-            "avg_lap": 130527
+            "avg_lap": 130549
         },
         {
             "car_model": 21,
@@ -159199,12 +159399,12 @@
         {
             "car_model": 30,
             "car_name": "BMW M4 GT3",
-            "drivers": 269,
-            "entries": 535,
+            "drivers": 270,
+            "entries": 536,
             "best_lap": 84355,
             "best_driver": "Guille Monge",
             "best_track": "brands_hatch",
-            "avg_lap": 146534
+            "avg_lap": 146530
         },
         {
             "car_model": 32,
@@ -159529,6 +159729,26 @@
             "last_seen": "2026-09-15 17:40:05"
         },
         {
+            "driver": "Shik GlavaMira",
+            "safety_score": 70.0,
+            "grade": "C",
+            "confidence": "very_low",
+            "total_laps": 2,
+            "valid_laps": 1,
+            "invalid_laps": 1,
+            "valid_lap_ratio": 0.5,
+            "penalties_count": 0,
+            "post_race_penalties_count": 0,
+            "invalid_laps_per_100": 50.0,
+            "penalties_per_100": 0.0,
+            "post_race_penalties_per_100": 0.0,
+            "sessions_count": 1,
+            "tracks_count": 1,
+            "servers_count": 1,
+            "first_seen": "2026-12-03 20:57:18",
+            "last_seen": "2026-12-03 20:57:18"
+        },
+        {
             "driver": "Igor Shakhalay",
             "safety_score": 69.3,
             "grade": "C",
@@ -159587,6 +159807,26 @@
             "servers_count": 1,
             "first_seen": "2026-09-14 14:29:56",
             "last_seen": "2026-09-14 14:29:56"
+        },
+        {
+            "driver": "Vladimir Zuev",
+            "safety_score": 55.0,
+            "grade": "D",
+            "confidence": "very_low",
+            "total_laps": 4,
+            "valid_laps": 1,
+            "invalid_laps": 3,
+            "valid_lap_ratio": 0.25,
+            "penalties_count": 0,
+            "post_race_penalties_count": 0,
+            "invalid_laps_per_100": 75.0,
+            "penalties_per_100": 0.0,
+            "post_race_penalties_per_100": 0.0,
+            "sessions_count": 1,
+            "tracks_count": 1,
+            "servers_count": 1,
+            "first_seen": "2026-12-03 20:57:18",
+            "last_seen": "2026-12-03 20:57:18"
         },
         {
             "driver": "Dmitry GLSD",
@@ -171451,6 +171691,26 @@
             "last_seen": "2026-06-13 19:44:09"
         },
         {
+            "driver": "Shik GlavaMira",
+            "safety_score": 70.0,
+            "grade": "C",
+            "confidence": "very_low",
+            "total_laps": 2,
+            "valid_laps": 1,
+            "invalid_laps": 1,
+            "valid_lap_ratio": 0.5,
+            "penalties_count": 0,
+            "post_race_penalties_count": 0,
+            "invalid_laps_per_100": 50.0,
+            "penalties_per_100": 0.0,
+            "post_race_penalties_per_100": 0.0,
+            "sessions_count": 1,
+            "tracks_count": 1,
+            "servers_count": 1,
+            "first_seen": "2026-12-03 20:57:18",
+            "last_seen": "2026-12-03 20:57:18"
+        },
+        {
             "driver": "Sippkorn Prajubsook",
             "safety_score": 70.0,
             "grade": "C",
@@ -181129,6 +181389,26 @@
             "servers_count": 1,
             "first_seen": "2026-06-20 17:09:26",
             "last_seen": "2026-06-20 17:33:25"
+        },
+        {
+            "driver": "Vladimir Zuev",
+            "safety_score": 55.0,
+            "grade": "D",
+            "confidence": "very_low",
+            "total_laps": 4,
+            "valid_laps": 1,
+            "invalid_laps": 3,
+            "valid_lap_ratio": 0.25,
+            "penalties_count": 0,
+            "post_race_penalties_count": 0,
+            "invalid_laps_per_100": 75.0,
+            "penalties_per_100": 0.0,
+            "post_race_penalties_per_100": 0.0,
+            "sessions_count": 1,
+            "tracks_count": 1,
+            "servers_count": 1,
+            "first_seen": "2026-12-03 20:57:18",
+            "last_seen": "2026-12-03 20:57:18"
         },
         {
             "driver": "Zhifeng Liang",
