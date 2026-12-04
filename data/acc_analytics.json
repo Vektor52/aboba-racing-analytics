@@ -1,8 +1,8 @@
 {
     "meta": {
-        "generated_at": "2026-12-05 00:39:49",
+        "generated_at": "2026-12-05 01:39:50",
         "activity_window_days": 90,
-        "active_cutoff": "2026-09-06 00:39:49",
+        "active_cutoff": "2026-09-06 01:39:50",
         "data_source": "SQLite",
         "safety_model": "v1_5_laps_penalties_clean_mileage_bonus_legend_ladder",
         "excluded_server_name_parts": [
@@ -20,23 +20,23 @@
         "privacy": "steam_id_server_id_and_local_paths_removed"
     },
     "site_stats": {
-        "drivers_total": 1542,
-        "drivers_active": 14,
+        "drivers_total": 1543,
+        "drivers_active": 15,
         "drivers_inactive": 1528,
         "servers_total": 5,
         "tracks_total": 8,
-        "sessions_total": 1608,
-        "sessions_last_7_days": 31,
-        "new_drivers_last_7_days": 6,
-        "lap_entries_total": 3163,
+        "sessions_total": 1610,
+        "sessions_last_7_days": 33,
+        "new_drivers_last_7_days": 7,
+        "lap_entries_total": 3164,
         "cars_total": 31,
-        "safety_laps_total": 24402,
+        "safety_laps_total": 24416,
         "safety_penalties_total": 709,
         "trusted_drivers_total": 0,
         "risky_drivers_total": 0,
-        "last_activity": "2026-12-04 19:46:32",
+        "last_activity": "2026-12-05 01:08:41",
         "top_track": "spa",
-        "top_track_sessions": 624,
+        "top_track_sessions": 626,
         "top_car_model": 35,
         "top_car_name": "McLaren 720S GT3 Evo 2023",
         "top_car_entries": 201
@@ -44,10 +44,10 @@
     "servers": [
         {
             "server_name": "SPA",
-            "sessions_count": 624,
+            "sessions_count": 626,
             "tracks_count": 1,
             "first_seen": "2026-06-04 20:09:24",
-            "last_seen": "2026-12-03 20:58:18"
+            "last_seen": "2026-12-05 01:08:41"
         },
         {
             "server_name": "ZOLDER",
@@ -117,9 +117,9 @@
         },
         {
             "track": "spa",
-            "sessions_count": 624,
+            "sessions_count": 626,
             "first_seen": "2026-06-04 20:09:24",
-            "last_seen": "2026-12-03 20:58:18"
+            "last_seen": "2026-12-05 01:08:41"
         },
         {
             "track": "zolder",
@@ -129,15 +129,15 @@
         }
     ],
     "activity_summary": {
-        "sessions": 1608,
+        "sessions": 1610,
         "drivers": 226,
-        "laps": 24402,
+        "laps": 24416,
         "servers": 5,
         "tracks": 8,
         "cars": 31,
-        "active_days": 113,
+        "active_days": 114,
         "first_activity": "2026-06-04",
-        "last_activity": "2026-12-04"
+        "last_activity": "2026-12-05"
     },
     "activity_by_date": [
         {
@@ -1156,18 +1156,27 @@
             "servers": 1,
             "tracks": 1,
             "entries": 9
+        },
+        {
+            "date": "2026-12-05",
+            "sessions": 2,
+            "drivers": 1,
+            "laps": 14,
+            "servers": 1,
+            "tracks": 1,
+            "entries": 1
         }
     ],
     "activity_by_server": [
         {
             "server_name": "SPA",
-            "sessions": 624,
-            "drivers": 890,
-            "laps": 12294,
+            "sessions": 626,
+            "drivers": 891,
+            "laps": 12308,
             "tracks": 1,
-            "entries": 1661,
+            "entries": 1662,
             "first_seen": "2026-06-04 20:09:24",
-            "last_seen": "2026-12-03 20:58:18"
+            "last_seen": "2026-12-05 01:08:41"
         },
         {
             "server_name": "ZOLDER",
@@ -1213,14 +1222,14 @@
     "activity_by_track": [
         {
             "track": "spa",
-            "sessions": 624,
-            "drivers": 890,
-            "laps": 12294,
+            "sessions": 626,
+            "drivers": 891,
+            "laps": 12308,
             "servers": 1,
-            "entries": 1661,
+            "entries": 1662,
             "best_lap": 136667,
             "best_driver": "Herbert Rikka | RMS",
-            "last_seen": "2026-12-03 20:58:18"
+            "last_seen": "2026-12-05 01:08:41"
         },
         {
             "track": "zolder",
@@ -1310,9 +1319,9 @@
         },
         {
             "session_type": "Qualifying",
-            "sessions": 432,
-            "entries": 1349,
-            "drivers": 955,
+            "sessions": 433,
+            "entries": 1350,
+            "drivers": 956,
             "best_lap": 84185
         },
         {
@@ -1359,9 +1368,9 @@
         {
             "car_model": 32,
             "car_name": "Ferrari 296 GT3",
-            "entries": 460,
-            "sessions": 301,
-            "drivers": 265,
+            "entries": 461,
+            "sessions": 302,
+            "drivers": 266,
             "tracks": 7,
             "best_lap": 85230
         },
@@ -1719,9 +1728,9 @@
             "weekday_number": 6,
             "weekday": "Saturday",
             "hour": 1,
-            "sessions": 9,
-            "servers": 3,
-            "tracks": 3
+            "sessions": 11,
+            "servers": 4,
+            "tracks": 4
         },
         {
             "weekday_number": 0,
@@ -2837,6 +2846,18 @@
         }
     ],
     "activity_detail": [
+        {
+            "date": "2026-12-05",
+            "server_name": "SPA",
+            "track": "spa",
+            "session_type": "Qualifying",
+            "sessions": 1,
+            "entries": 1,
+            "drivers": 1,
+            "laps": 14,
+            "best_lap": 162397,
+            "best_driver": "Akio Kholmukhamedov"
+        },
         {
             "date": "2026-12-04",
             "server_name": "MONZA",
@@ -7255,6 +7276,18 @@
         }
     ],
     "drivers": [
+        {
+            "driver": "Akio Kholmukhamedov",
+            "first_seen": "2026-12-05 01:07:39",
+            "last_seen": "2026-12-05 01:07:39",
+            "days_since_last_seen": 0,
+            "active": true,
+            "sessions_count": 1,
+            "tracks_count": 1,
+            "servers_count": 1,
+            "cars_count": 1,
+            "entries_count": 1
+        },
         {
             "driver": "Alexander Belsky",
             "first_seen": "2026-09-14 14:29:56",
@@ -26252,6 +26285,26 @@
             "favorite_track": "spa",
             "favorite_car_model": 35,
             "favorite_car_name": "McLaren 720S GT3 Evo 2023"
+        },
+        {
+            "driver": "Akio Kholmukhamedov",
+            "active": true,
+            "first_seen": "2026-12-05 01:07:39",
+            "last_seen": "2026-12-05 01:07:39",
+            "days_since_last_seen": 0,
+            "sessions_count": 1,
+            "tracks_count": 1,
+            "servers_count": 1,
+            "cars_count": 1,
+            "entries_count": 1,
+            "best_lap": 162397,
+            "best_track": "spa",
+            "best_session": "Qualifying",
+            "best_car_model": 32,
+            "best_car_name": "Ferrari 296 GT3",
+            "favorite_track": "spa",
+            "favorite_car_model": 32,
+            "favorite_car_name": "Ferrari 296 GT3"
         },
         {
             "driver": "Isaac Melvatron",
@@ -56815,6 +56868,68 @@
         }
     ],
     "driver_profiles": [
+        {
+            "driver": "Akio Kholmukhamedov",
+            "active": true,
+            "first_seen": "2026-12-05 01:07:39",
+            "last_seen": "2026-12-05 01:07:39",
+            "days_since_last_seen": 0,
+            "sessions_count": 1,
+            "tracks_count": 1,
+            "servers_count": 1,
+            "cars_count": 1,
+            "entries_count": 1,
+            "total_laps": 8,
+            "valid_laps": 3,
+            "invalid_laps": 5,
+            "best_lap": 162397,
+            "best_track": "spa",
+            "best_session": "Qualifying",
+            "best_car_model": 32,
+            "best_car_name": "Ferrari 296 GT3",
+            "favorite_track": "spa",
+            "favorite_car_model": 32,
+            "favorite_car_name": "Ferrari 296 GT3",
+            "track_bests": [
+                {
+                    "track": "spa",
+                    "best_lap": 162397,
+                    "sector1": 47547,
+                    "sector2": 71310,
+                    "sector3": 43525,
+                    "car_model": 32,
+                    "car_name": "Ferrari 296 GT3",
+                    "session": "Qualifying",
+                    "server_name": "SPA",
+                    "session_date": "2026-12-05 01:07:39"
+                }
+            ],
+            "car_usage": [
+                {
+                    "car_model": 32,
+                    "car_name": "Ferrari 296 GT3",
+                    "entries": 1,
+                    "tracks": 1,
+                    "best_lap": 162397,
+                    "best_track": "spa"
+                }
+            ],
+            "server_usage": [
+                {
+                    "server_name": "SPA",
+                    "entries": 1,
+                    "tracks": 1,
+                    "last_seen": "2026-12-05 01:07:39"
+                }
+            ],
+            "session_types": [
+                {
+                    "session": "Qualifying",
+                    "entries": 1,
+                    "best_lap": 162397
+                }
+            ]
+        },
         {
             "driver": "Alexander Belsky",
             "active": true,
@@ -159661,12 +159776,12 @@
         {
             "car_model": 32,
             "car_name": "Ferrari 296 GT3",
-            "drivers": 4,
-            "entries": 10,
+            "drivers": 5,
+            "entries": 11,
             "best_lap": 93507,
             "best_driver": "Andrei D1ver",
             "best_track": "zolder",
-            "avg_lap": 112603
+            "avg_lap": 117130
         },
         {
             "car_model": 1,
@@ -159773,12 +159888,12 @@
         {
             "car_model": 32,
             "car_name": "Ferrari 296 GT3",
-            "drivers": 265,
-            "entries": 460,
+            "drivers": 266,
+            "entries": 461,
             "best_lap": 85230,
             "best_driver": "Raf Rigor",
             "best_track": "brands_hatch",
-            "avg_lap": 138447
+            "avg_lap": 138499
         },
         {
             "car_model": 34,
@@ -160213,6 +160328,26 @@
             "last_seen": "2026-09-13 07:45:51"
         },
         {
+            "driver": "Akio Kholmukhamedov",
+            "safety_score": 63.5,
+            "grade": "C",
+            "confidence": "very_low",
+            "total_laps": 8,
+            "valid_laps": 3,
+            "invalid_laps": 5,
+            "valid_lap_ratio": 0.375,
+            "penalties_count": 0,
+            "post_race_penalties_count": 0,
+            "invalid_laps_per_100": 62.5,
+            "penalties_per_100": 0.0,
+            "post_race_penalties_per_100": 0.0,
+            "sessions_count": 1,
+            "tracks_count": 1,
+            "servers_count": 1,
+            "first_seen": "2026-12-05 01:07:39",
+            "last_seen": "2026-12-05 01:07:39"
+        },
+        {
             "driver": "Ilya Zalupin",
             "safety_score": 60.0,
             "grade": "C",
@@ -160311,6 +160446,26 @@
             "servers_count": 1,
             "first_seen": "2026-09-11 01:01:51",
             "last_seen": "2026-09-11 01:01:51"
+        },
+        {
+            "driver": "Cornell Qabristanski",
+            "safety_score": 41.0,
+            "grade": "D",
+            "confidence": "very_low",
+            "total_laps": 6,
+            "valid_laps": 0,
+            "invalid_laps": 6,
+            "valid_lap_ratio": 0.0,
+            "penalties_count": 0,
+            "post_race_penalties_count": 0,
+            "invalid_laps_per_100": 100.0,
+            "penalties_per_100": 0.0,
+            "post_race_penalties_per_100": 0.0,
+            "sessions_count": 1,
+            "tracks_count": 1,
+            "servers_count": 1,
+            "first_seen": "2026-12-05 01:07:39",
+            "last_seen": "2026-12-05 01:07:39"
         },
         {
             "driver": "Aleksandr Krysanov",
@@ -175995,6 +176150,26 @@
             "last_seen": "2026-08-20 09:00:16"
         },
         {
+            "driver": "Akio Kholmukhamedov",
+            "safety_score": 63.5,
+            "grade": "C",
+            "confidence": "very_low",
+            "total_laps": 8,
+            "valid_laps": 3,
+            "invalid_laps": 5,
+            "valid_lap_ratio": 0.375,
+            "penalties_count": 0,
+            "post_race_penalties_count": 0,
+            "invalid_laps_per_100": 62.5,
+            "penalties_per_100": 0.0,
+            "post_race_penalties_per_100": 0.0,
+            "sessions_count": 1,
+            "tracks_count": 1,
+            "servers_count": 1,
+            "first_seen": "2026-12-05 01:07:39",
+            "last_seen": "2026-12-05 01:07:39"
+        },
+        {
             "driver": "Alexander Okmark",
             "safety_score": 63.5,
             "grade": "C",
@@ -186673,6 +186848,26 @@
             "servers_count": 1,
             "first_seen": "2026-06-26 02:27:37",
             "last_seen": "2026-06-26 02:27:37"
+        },
+        {
+            "driver": "Cornell Qabristanski",
+            "safety_score": 41.0,
+            "grade": "D",
+            "confidence": "very_low",
+            "total_laps": 6,
+            "valid_laps": 0,
+            "invalid_laps": 6,
+            "valid_lap_ratio": 0.0,
+            "penalties_count": 0,
+            "post_race_penalties_count": 0,
+            "invalid_laps_per_100": 100.0,
+            "penalties_per_100": 0.0,
+            "post_race_penalties_per_100": 0.0,
+            "sessions_count": 1,
+            "tracks_count": 1,
+            "servers_count": 1,
+            "first_seen": "2026-12-05 01:07:39",
+            "last_seen": "2026-12-05 01:07:39"
         },
         {
             "driver": "fullsend kryos",
