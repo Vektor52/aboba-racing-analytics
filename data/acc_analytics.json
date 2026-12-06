@@ -1,8 +1,8 @@
 {
     "meta": {
-        "generated_at": "2026-12-06 22:39:49",
+        "generated_at": "2026-12-06 23:39:49",
         "activity_window_days": 90,
-        "active_cutoff": "2026-09-07 22:39:49",
+        "active_cutoff": "2026-09-07 23:39:49",
         "data_source": "SQLite",
         "safety_model": "v1_5_laps_penalties_clean_mileage_bonus_legend_ladder",
         "excluded_server_name_parts": [
@@ -20,21 +20,21 @@
         "privacy": "steam_id_server_id_and_local_paths_removed"
     },
     "site_stats": {
-        "drivers_total": 1543,
-        "drivers_active": 15,
+        "drivers_total": 1545,
+        "drivers_active": 17,
         "drivers_inactive": 1528,
         "servers_total": 5,
         "tracks_total": 8,
-        "sessions_total": 1620,
-        "sessions_last_7_days": 26,
-        "new_drivers_last_7_days": 6,
-        "lap_entries_total": 3164,
+        "sessions_total": 1621,
+        "sessions_last_7_days": 27,
+        "new_drivers_last_7_days": 8,
+        "lap_entries_total": 3166,
         "cars_total": 31,
-        "safety_laps_total": 24416,
+        "safety_laps_total": 24434,
         "safety_penalties_total": 709,
         "trusted_drivers_total": 0,
         "risky_drivers_total": 0,
-        "last_activity": "2026-12-06 21:43:25",
+        "last_activity": "2026-12-06 23:22:09",
         "top_track": "spa",
         "top_track_sessions": 629,
         "top_car_model": 35,
@@ -58,10 +58,10 @@
         },
         {
             "server_name": "Brands Hatch",
-            "sessions_count": 215,
+            "sessions_count": 216,
             "tracks_count": 5,
             "first_seen": "2026-06-18 22:16:39",
-            "last_seen": "2026-12-06 11:54:14"
+            "last_seen": "2026-12-06 23:22:09"
         },
         {
             "server_name": "MONZA",
@@ -87,9 +87,9 @@
         },
         {
             "track": "brands_hatch",
-            "sessions_count": 175,
+            "sessions_count": 176,
             "first_seen": "2026-06-21 20:49:40",
-            "last_seen": "2026-12-06 11:54:14"
+            "last_seen": "2026-12-06 23:22:09"
         },
         {
             "track": "cota",
@@ -129,9 +129,9 @@
         }
     ],
     "activity_summary": {
-        "sessions": 1620,
+        "sessions": 1621,
         "drivers": 226,
-        "laps": 24416,
+        "laps": 24434,
         "servers": 5,
         "tracks": 8,
         "cars": 31,
@@ -1168,12 +1168,12 @@
         },
         {
             "date": "2026-12-06",
-            "sessions": 10,
-            "drivers": 0,
-            "laps": 0,
+            "sessions": 11,
+            "drivers": 2,
+            "laps": 18,
             "servers": 5,
             "tracks": 5,
-            "entries": 0
+            "entries": 2
         }
     ],
     "activity_by_server": [
@@ -1209,13 +1209,13 @@
         },
         {
             "server_name": "Brands Hatch",
-            "sessions": 215,
-            "drivers": 108,
-            "laps": 1910,
+            "sessions": 216,
+            "drivers": 110,
+            "laps": 1928,
             "tracks": 5,
-            "entries": 219,
+            "entries": 221,
             "first_seen": "2026-06-18 22:16:39",
-            "last_seen": "2026-12-06 11:54:14"
+            "last_seen": "2026-12-06 23:22:09"
         },
         {
             "server_name": "ABOBA RACING Nordschleife GP /VOLGA-RUS/",
@@ -1264,14 +1264,14 @@
         },
         {
             "track": "brands_hatch",
-            "sessions": 175,
-            "drivers": 89,
-            "laps": 1678,
+            "sessions": 176,
+            "drivers": 91,
+            "laps": 1696,
             "servers": 1,
-            "entries": 187,
+            "entries": 189,
             "best_lap": 83802,
             "best_driver": "Isaac Melvatron",
-            "last_seen": "2026-12-06 11:54:14"
+            "last_seen": "2026-12-06 23:22:09"
         },
         {
             "track": "nurburgring_24h",
@@ -1328,9 +1328,9 @@
         },
         {
             "session_type": "Qualifying",
-            "sessions": 433,
-            "entries": 1350,
-            "drivers": 956,
+            "sessions": 434,
+            "entries": 1352,
+            "drivers": 958,
             "best_lap": 84185
         },
         {
@@ -1431,11 +1431,11 @@
         {
             "car_model": 20,
             "car_name": "AMR V8 Vantage (2019)",
-            "entries": 84,
-            "sessions": 75,
-            "drivers": 45,
+            "entries": 86,
+            "sessions": 76,
+            "drivers": 47,
             "tracks": 5,
-            "best_lap": 86935
+            "best_lap": 86380
         },
         {
             "car_model": 1,
@@ -2849,12 +2849,24 @@
             "weekday_number": 0,
             "weekday": "Sunday",
             "hour": 23,
-            "sessions": 17,
+            "sessions": 18,
             "servers": 5,
             "tracks": 5
         }
     ],
     "activity_detail": [
+        {
+            "date": "2026-12-06",
+            "server_name": "Brands Hatch",
+            "track": "brands_hatch",
+            "session_type": "Qualifying",
+            "sessions": 1,
+            "entries": 2,
+            "drivers": 2,
+            "laps": 18,
+            "best_lap": 86380,
+            "best_driver": "Christian Falavena [DT]"
+        },
         {
             "date": "2026-12-05",
             "server_name": "SPA",
@@ -7322,6 +7334,18 @@
             "entries_count": 9
         },
         {
+            "driver": "Christian Falavena [DT]",
+            "first_seen": "2026-12-06 23:22:09",
+            "last_seen": "2026-12-06 23:22:09",
+            "days_since_last_seen": 0,
+            "active": true,
+            "sessions_count": 1,
+            "tracks_count": 1,
+            "servers_count": 1,
+            "cars_count": 1,
+            "entries_count": 1
+        },
+        {
             "driver": "Dmitry GLSD",
             "first_seen": "2026-09-11 01:01:51",
             "last_seen": "2026-09-11 01:01:51",
@@ -7386,6 +7410,18 @@
             "first_seen": "2026-11-29 12:34:27",
             "last_seen": "2026-11-29 12:34:27",
             "days_since_last_seen": 7,
+            "active": true,
+            "sessions_count": 1,
+            "tracks_count": 1,
+            "servers_count": 1,
+            "cars_count": 1,
+            "entries_count": 1
+        },
+        {
+            "driver": "Nicolò Crepaldi",
+            "first_seen": "2026-12-06 23:22:09",
+            "last_seen": "2026-12-06 23:22:09",
+            "days_since_last_seen": 0,
             "active": true,
             "sessions_count": 1,
             "tracks_count": 1,
@@ -26056,6 +26092,26 @@
             "favorite_car_name": "McLaren 720S GT3 Evo 2023"
         },
         {
+            "driver": "Christian Falavena [DT]",
+            "active": true,
+            "first_seen": "2026-12-06 23:22:09",
+            "last_seen": "2026-12-06 23:22:09",
+            "days_since_last_seen": 0,
+            "sessions_count": 1,
+            "tracks_count": 1,
+            "servers_count": 1,
+            "cars_count": 1,
+            "entries_count": 1,
+            "best_lap": 86380,
+            "best_track": "brands_hatch",
+            "best_session": "Qualifying",
+            "best_car_model": 20,
+            "best_car_name": "AMR V8 Vantage (2019)",
+            "favorite_track": "brands_hatch",
+            "favorite_car_model": 20,
+            "favorite_car_name": "AMR V8 Vantage (2019)"
+        },
+        {
             "driver": "Igor Shakhalay",
             "active": true,
             "first_seen": "2026-09-12 17:44:59",
@@ -26074,6 +26130,26 @@
             "favorite_track": "brands_hatch",
             "favorite_car_model": 14,
             "favorite_car_name": "Jaguar G3"
+        },
+        {
+            "driver": "Nicolò Crepaldi",
+            "active": true,
+            "first_seen": "2026-12-06 23:22:09",
+            "last_seen": "2026-12-06 23:22:09",
+            "days_since_last_seen": 0,
+            "sessions_count": 1,
+            "tracks_count": 1,
+            "servers_count": 1,
+            "cars_count": 1,
+            "entries_count": 1,
+            "best_lap": 88355,
+            "best_track": "brands_hatch",
+            "best_session": "Qualifying",
+            "best_car_model": 20,
+            "best_car_name": "AMR V8 Vantage (2019)",
+            "favorite_track": "brands_hatch",
+            "favorite_car_model": 20,
+            "favorite_car_name": "AMR V8 Vantage (2019)"
         },
         {
             "driver": "Andrei D1ver",
@@ -57152,6 +57228,68 @@
             ]
         },
         {
+            "driver": "Christian Falavena [DT]",
+            "active": true,
+            "first_seen": "2026-12-06 23:22:09",
+            "last_seen": "2026-12-06 23:22:09",
+            "days_since_last_seen": 0,
+            "sessions_count": 1,
+            "tracks_count": 1,
+            "servers_count": 1,
+            "cars_count": 1,
+            "entries_count": 1,
+            "total_laps": 9,
+            "valid_laps": 6,
+            "invalid_laps": 3,
+            "best_lap": 86380,
+            "best_track": "brands_hatch",
+            "best_session": "Qualifying",
+            "best_car_model": 20,
+            "best_car_name": "AMR V8 Vantage (2019)",
+            "favorite_track": "brands_hatch",
+            "favorite_car_model": 20,
+            "favorite_car_name": "AMR V8 Vantage (2019)",
+            "track_bests": [
+                {
+                    "track": "brands_hatch",
+                    "best_lap": 86380,
+                    "sector1": 27707,
+                    "sector2": 22397,
+                    "sector3": 36275,
+                    "car_model": 20,
+                    "car_name": "AMR V8 Vantage (2019)",
+                    "session": "Qualifying",
+                    "server_name": "Brands Hatch",
+                    "session_date": "2026-12-06 23:22:09"
+                }
+            ],
+            "car_usage": [
+                {
+                    "car_model": 20,
+                    "car_name": "AMR V8 Vantage (2019)",
+                    "entries": 1,
+                    "tracks": 1,
+                    "best_lap": 86380,
+                    "best_track": "brands_hatch"
+                }
+            ],
+            "server_usage": [
+                {
+                    "server_name": "Brands Hatch",
+                    "entries": 1,
+                    "tracks": 1,
+                    "last_seen": "2026-12-06 23:22:09"
+                }
+            ],
+            "session_types": [
+                {
+                    "session": "Qualifying",
+                    "entries": 1,
+                    "best_lap": 86380
+                }
+            ]
+        },
+        {
             "driver": "Dmitry GLSD",
             "active": true,
             "first_seen": "2026-09-11 01:01:51",
@@ -57725,6 +57863,68 @@
                     "session": "Qualifying",
                     "entries": 1,
                     "best_lap": 112757
+                }
+            ]
+        },
+        {
+            "driver": "Nicolò Crepaldi",
+            "active": true,
+            "first_seen": "2026-12-06 23:22:09",
+            "last_seen": "2026-12-06 23:22:09",
+            "days_since_last_seen": 0,
+            "sessions_count": 1,
+            "tracks_count": 1,
+            "servers_count": 1,
+            "cars_count": 1,
+            "entries_count": 1,
+            "total_laps": 9,
+            "valid_laps": 3,
+            "invalid_laps": 6,
+            "best_lap": 88355,
+            "best_track": "brands_hatch",
+            "best_session": "Qualifying",
+            "best_car_model": 20,
+            "best_car_name": "AMR V8 Vantage (2019)",
+            "favorite_track": "brands_hatch",
+            "favorite_car_model": 20,
+            "favorite_car_name": "AMR V8 Vantage (2019)",
+            "track_bests": [
+                {
+                    "track": "brands_hatch",
+                    "best_lap": 88355,
+                    "sector1": 28472,
+                    "sector2": 22997,
+                    "sector3": 36395,
+                    "car_model": 20,
+                    "car_name": "AMR V8 Vantage (2019)",
+                    "session": "Qualifying",
+                    "server_name": "Brands Hatch",
+                    "session_date": "2026-12-06 23:22:09"
+                }
+            ],
+            "car_usage": [
+                {
+                    "car_model": 20,
+                    "car_name": "AMR V8 Vantage (2019)",
+                    "entries": 1,
+                    "tracks": 1,
+                    "best_lap": 88355,
+                    "best_track": "brands_hatch"
+                }
+            ],
+            "server_usage": [
+                {
+                    "server_name": "Brands Hatch",
+                    "entries": 1,
+                    "tracks": 1,
+                    "last_seen": "2026-12-06 23:22:09"
+                }
+            ],
+            "session_types": [
+                {
+                    "session": "Qualifying",
+                    "entries": 1,
+                    "best_lap": 88355
                 }
             ]
         },
@@ -159713,6 +159913,16 @@
             "avg_lap": 114257
         },
         {
+            "car_model": 20,
+            "car_name": "AMR V8 Vantage (2019)",
+            "drivers": 4,
+            "entries": 4,
+            "best_lap": 86380,
+            "best_driver": "Christian Falavena [DT]",
+            "best_track": "brands_hatch",
+            "avg_lap": 99558
+        },
+        {
             "car_model": 14,
             "car_name": "Jaguar G3",
             "drivers": 2,
@@ -159821,16 +160031,6 @@
             "best_driver": "Andrei D1ver",
             "best_track": "barcelona",
             "avg_lap": 109012
-        },
-        {
-            "car_model": 20,
-            "car_name": "AMR V8 Vantage (2019)",
-            "drivers": 2,
-            "entries": 2,
-            "best_lap": 111022,
-            "best_driver": "Paul Competizionov",
-            "best_track": "barcelona",
-            "avg_lap": 111750
         },
         {
             "car_model": 7,
@@ -159947,12 +160147,12 @@
         {
             "car_model": 20,
             "car_name": "AMR V8 Vantage (2019)",
-            "drivers": 45,
-            "entries": 84,
-            "best_lap": 86935,
-            "best_driver": "Ertan Tuncay",
+            "drivers": 47,
+            "entries": 86,
+            "best_lap": 86380,
+            "best_driver": "Christian Falavena [DT]",
             "best_track": "brands_hatch",
-            "avg_lap": 131130
+            "avg_lap": 130113
         },
         {
             "car_model": 14,
@@ -160197,6 +160397,26 @@
             "last_seen": "2026-11-29 20:28:04"
         },
         {
+            "driver": "Christian Falavena [DT]",
+            "safety_score": 81.0,
+            "grade": "B",
+            "confidence": "very_low",
+            "total_laps": 9,
+            "valid_laps": 6,
+            "invalid_laps": 3,
+            "valid_lap_ratio": 0.667,
+            "penalties_count": 0,
+            "post_race_penalties_count": 0,
+            "invalid_laps_per_100": 33.33,
+            "penalties_per_100": 0.0,
+            "post_race_penalties_per_100": 0.0,
+            "sessions_count": 1,
+            "tracks_count": 1,
+            "servers_count": 1,
+            "first_seen": "2026-12-06 23:22:09",
+            "last_seen": "2026-12-06 23:22:09"
+        },
+        {
             "driver": "Andrei D1ver",
             "safety_score": 80.0,
             "grade": "B",
@@ -160355,6 +160575,26 @@
             "servers_count": 1,
             "first_seen": "2026-12-05 01:07:39",
             "last_seen": "2026-12-05 01:07:39"
+        },
+        {
+            "driver": "Nicolò Crepaldi",
+            "safety_score": 61.0,
+            "grade": "C",
+            "confidence": "very_low",
+            "total_laps": 9,
+            "valid_laps": 3,
+            "invalid_laps": 6,
+            "valid_lap_ratio": 0.333,
+            "penalties_count": 0,
+            "post_race_penalties_count": 0,
+            "invalid_laps_per_100": 66.67,
+            "penalties_per_100": 0.0,
+            "post_race_penalties_per_100": 0.0,
+            "sessions_count": 1,
+            "tracks_count": 1,
+            "servers_count": 1,
+            "first_seen": "2026-12-06 23:22:09",
+            "last_seen": "2026-12-06 23:22:09"
         },
         {
             "driver": "Ilya Zalupin",
@@ -165577,6 +165817,26 @@
             "servers_count": 1,
             "first_seen": "2026-07-26 09:42:45",
             "last_seen": "2026-07-26 10:40:19"
+        },
+        {
+            "driver": "Christian Falavena [DT]",
+            "safety_score": 81.0,
+            "grade": "B",
+            "confidence": "very_low",
+            "total_laps": 9,
+            "valid_laps": 6,
+            "invalid_laps": 3,
+            "valid_lap_ratio": 0.667,
+            "penalties_count": 0,
+            "post_race_penalties_count": 0,
+            "invalid_laps_per_100": 33.33,
+            "penalties_per_100": 0.0,
+            "post_race_penalties_per_100": 0.0,
+            "sessions_count": 1,
+            "tracks_count": 1,
+            "servers_count": 1,
+            "first_seen": "2026-12-06 23:22:09",
+            "last_seen": "2026-12-06 23:22:09"
         },
         {
             "driver": "David Martin",
@@ -177437,6 +177697,26 @@
             "servers_count": 1,
             "first_seen": "2026-06-04 21:26:50",
             "last_seen": "2026-06-04 21:51:56"
+        },
+        {
+            "driver": "Nicolò Crepaldi",
+            "safety_score": 61.0,
+            "grade": "C",
+            "confidence": "very_low",
+            "total_laps": 9,
+            "valid_laps": 3,
+            "invalid_laps": 6,
+            "valid_lap_ratio": 0.333,
+            "penalties_count": 0,
+            "post_race_penalties_count": 0,
+            "invalid_laps_per_100": 66.67,
+            "penalties_per_100": 0.0,
+            "post_race_penalties_per_100": 0.0,
+            "sessions_count": 1,
+            "tracks_count": 1,
+            "servers_count": 1,
+            "first_seen": "2026-12-06 23:22:09",
+            "last_seen": "2026-12-06 23:22:09"
         },
         {
             "driver": "Omar Rodriguez Roman",
