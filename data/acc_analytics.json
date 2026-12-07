@@ -1,8 +1,8 @@
 {
     "meta": {
-        "generated_at": "2026-12-07 15:39:49",
+        "generated_at": "2026-12-07 16:39:49",
         "activity_window_days": 90,
-        "active_cutoff": "2026-09-08 15:39:49",
+        "active_cutoff": "2026-09-08 16:39:49",
         "data_source": "SQLite",
         "safety_model": "v1_5_laps_penalties_clean_mileage_bonus_legend_ladder",
         "excluded_server_name_parts": [
@@ -20,26 +20,26 @@
         "privacy": "steam_id_server_id_and_local_paths_removed"
     },
     "site_stats": {
-        "drivers_total": 1545,
-        "drivers_active": 17,
+        "drivers_total": 1546,
+        "drivers_active": 18,
         "drivers_inactive": 1528,
         "servers_total": 5,
         "tracks_total": 8,
-        "sessions_total": 1621,
+        "sessions_total": 1622,
         "sessions_last_7_days": 27,
-        "new_drivers_last_7_days": 8,
-        "lap_entries_total": 3166,
+        "new_drivers_last_7_days": 9,
+        "lap_entries_total": 3167,
         "cars_total": 31,
-        "safety_laps_total": 24434,
+        "safety_laps_total": 24440,
         "safety_penalties_total": 709,
         "trusted_drivers_total": 0,
         "risky_drivers_total": 0,
-        "last_activity": "2026-12-06 23:22:09",
+        "last_activity": "2026-12-07 16:34:55",
         "top_track": "spa",
         "top_track_sessions": 629,
         "top_car_model": 35,
         "top_car_name": "McLaren 720S GT3 Evo 2023",
-        "top_car_entries": 201
+        "top_car_entries": 202
     },
     "servers": [
         {
@@ -65,10 +65,10 @@
         },
         {
             "server_name": "MONZA",
-            "sessions_count": 281,
+            "sessions_count": 282,
             "tracks_count": 1,
             "first_seen": "2026-06-28 20:19:37",
-            "last_seen": "2026-12-06 11:54:14"
+            "last_seen": "2026-12-07 16:34:55"
         },
         {
             "server_name": "ABOBA RACING Nordschleife GP /VOLGA-RUS/",
@@ -99,9 +99,9 @@
         },
         {
             "track": "monza",
-            "sessions_count": 285,
+            "sessions_count": 286,
             "first_seen": "2026-06-21 20:38:53",
-            "last_seen": "2026-12-06 11:54:14"
+            "last_seen": "2026-12-07 16:34:55"
         },
         {
             "track": "nurburgring",
@@ -129,15 +129,15 @@
         }
     ],
     "activity_summary": {
-        "sessions": 1621,
+        "sessions": 1622,
         "drivers": 226,
-        "laps": 24434,
+        "laps": 24440,
         "servers": 5,
         "tracks": 8,
         "cars": 31,
-        "active_days": 115,
+        "active_days": 116,
         "first_activity": "2026-06-04",
-        "last_activity": "2026-12-06"
+        "last_activity": "2026-12-07"
     },
     "activity_by_date": [
         {
@@ -1174,6 +1174,15 @@
             "servers": 5,
             "tracks": 5,
             "entries": 2
+        },
+        {
+            "date": "2026-12-07",
+            "sessions": 1,
+            "drivers": 1,
+            "laps": 6,
+            "servers": 1,
+            "tracks": 1,
+            "entries": 1
         }
     ],
     "activity_by_server": [
@@ -1199,13 +1208,13 @@
         },
         {
             "server_name": "MONZA",
-            "sessions": 281,
-            "drivers": 371,
-            "laps": 5705,
+            "sessions": 282,
+            "drivers": 372,
+            "laps": 5711,
             "tracks": 1,
-            "entries": 703,
+            "entries": 704,
             "first_seen": "2026-06-28 20:19:37",
-            "last_seen": "2026-12-06 11:54:14"
+            "last_seen": "2026-12-07 16:34:55"
         },
         {
             "server_name": "Brands Hatch",
@@ -1253,14 +1262,14 @@
         },
         {
             "track": "monza",
-            "sessions": 285,
-            "drivers": 371,
-            "laps": 5705,
+            "sessions": 286,
+            "drivers": 372,
+            "laps": 5711,
             "servers": 2,
-            "entries": 703,
+            "entries": 704,
             "best_lap": 107127,
             "best_driver": "Wolfgang Straub",
-            "last_seen": "2026-12-06 11:54:14"
+            "last_seen": "2026-12-07 16:34:55"
         },
         {
             "track": "brands_hatch",
@@ -1328,9 +1337,9 @@
         },
         {
             "session_type": "Qualifying",
-            "sessions": 434,
-            "entries": 1352,
-            "drivers": 958,
+            "sessions": 435,
+            "entries": 1353,
+            "drivers": 959,
             "best_lap": 84185
         },
         {
@@ -1359,9 +1368,9 @@
         {
             "car_model": 35,
             "car_name": "McLaren 720S GT3 Evo 2023",
-            "entries": 832,
-            "sessions": 453,
-            "drivers": 375,
+            "entries": 833,
+            "sessions": 454,
+            "drivers": 376,
             "tracks": 7,
             "best_lap": 83802
         },
@@ -2409,7 +2418,7 @@
             "weekday_number": 1,
             "weekday": "Monday",
             "hour": 16,
-            "sessions": 9,
+            "sessions": 10,
             "servers": 4,
             "tracks": 4
         },
@@ -2855,6 +2864,18 @@
         }
     ],
     "activity_detail": [
+        {
+            "date": "2026-12-07",
+            "server_name": "MONZA",
+            "track": "monza",
+            "session_type": "Qualifying",
+            "sessions": 1,
+            "entries": 1,
+            "drivers": 1,
+            "laps": 6,
+            "best_lap": 107977,
+            "best_driver": "pier bonato"
+        },
         {
             "date": "2026-12-06",
             "server_name": "Brands Hatch",
@@ -7434,6 +7455,18 @@
             "first_seen": "2026-09-11 01:01:51",
             "last_seen": "2026-09-11 01:01:51",
             "days_since_last_seen": 87,
+            "active": true,
+            "sessions_count": 1,
+            "tracks_count": 1,
+            "servers_count": 1,
+            "cars_count": 1,
+            "entries_count": 1
+        },
+        {
+            "driver": "pier bonato",
+            "first_seen": "2026-12-07 16:34:55",
+            "last_seen": "2026-12-07 16:34:55",
+            "days_since_last_seen": 0,
             "active": true,
             "sessions_count": 1,
             "tracks_count": 1,
@@ -25872,6 +25905,22 @@
             "driver_days_since_last_seen": 11
         },
         {
+            "track": "monza",
+            "driver": "pier bonato",
+            "car_model": 35,
+            "car_name": "McLaren 720S GT3 Evo 2023",
+            "session": "Qualifying",
+            "lap_ms": 107977,
+            "sector1": 34952,
+            "sector2": 38005,
+            "sector3": 35020,
+            "server_name": "MONZA",
+            "session_date": "2026-12-07 16:34:55",
+            "active_driver": true,
+            "driver_last_seen": "2026-12-07 16:34:55",
+            "driver_days_since_last_seen": 0
+        },
+        {
             "track": "barcelona",
             "driver": "Ekaterina Brysina",
             "car_model": 35,
@@ -25886,22 +25935,6 @@
             "active_driver": true,
             "driver_last_seen": "2026-11-26 19:35:04",
             "driver_days_since_last_seen": 11
-        },
-        {
-            "track": "monza",
-            "driver": "猩之助 野人",
-            "car_model": 30,
-            "car_name": "BMW M4 GT3",
-            "session": "Qualifying",
-            "lap_ms": 108450,
-            "sector1": 35027,
-            "sector2": 38175,
-            "sector3": 35247,
-            "server_name": "MONZA",
-            "session_date": "2026-12-04 18:16:15",
-            "active_driver": true,
-            "driver_last_seen": "2026-12-04 18:16:15",
-            "driver_days_since_last_seen": 3
         },
         {
             "track": "nurburgring",
@@ -26170,6 +26203,26 @@
             "favorite_track": "zolder",
             "favorite_car_model": 32,
             "favorite_car_name": "Ferrari 296 GT3"
+        },
+        {
+            "driver": "pier bonato",
+            "active": true,
+            "first_seen": "2026-12-07 16:34:55",
+            "last_seen": "2026-12-07 16:34:55",
+            "days_since_last_seen": 0,
+            "sessions_count": 1,
+            "tracks_count": 1,
+            "servers_count": 1,
+            "cars_count": 1,
+            "entries_count": 1,
+            "best_lap": 107977,
+            "best_track": "monza",
+            "best_session": "Qualifying",
+            "best_car_model": 35,
+            "best_car_name": "McLaren 720S GT3 Evo 2023",
+            "favorite_track": "monza",
+            "favorite_car_model": 35,
+            "favorite_car_name": "McLaren 720S GT3 Evo 2023"
         },
         {
             "driver": "猩之助 野人",
@@ -57987,6 +58040,68 @@
                     "session": "Qualifying",
                     "entries": 1,
                     "best_lap": 111022
+                }
+            ]
+        },
+        {
+            "driver": "pier bonato",
+            "active": true,
+            "first_seen": "2026-12-07 16:34:55",
+            "last_seen": "2026-12-07 16:34:55",
+            "days_since_last_seen": 0,
+            "sessions_count": 1,
+            "tracks_count": 1,
+            "servers_count": 1,
+            "cars_count": 1,
+            "entries_count": 1,
+            "total_laps": 6,
+            "valid_laps": 2,
+            "invalid_laps": 4,
+            "best_lap": 107977,
+            "best_track": "monza",
+            "best_session": "Qualifying",
+            "best_car_model": 35,
+            "best_car_name": "McLaren 720S GT3 Evo 2023",
+            "favorite_track": "monza",
+            "favorite_car_model": 35,
+            "favorite_car_name": "McLaren 720S GT3 Evo 2023",
+            "track_bests": [
+                {
+                    "track": "monza",
+                    "best_lap": 107977,
+                    "sector1": 34952,
+                    "sector2": 38005,
+                    "sector3": 35020,
+                    "car_model": 35,
+                    "car_name": "McLaren 720S GT3 Evo 2023",
+                    "session": "Qualifying",
+                    "server_name": "MONZA",
+                    "session_date": "2026-12-07 16:34:55"
+                }
+            ],
+            "car_usage": [
+                {
+                    "car_model": 35,
+                    "car_name": "McLaren 720S GT3 Evo 2023",
+                    "entries": 1,
+                    "tracks": 1,
+                    "best_lap": 107977,
+                    "best_track": "monza"
+                }
+            ],
+            "server_usage": [
+                {
+                    "server_name": "MONZA",
+                    "entries": 1,
+                    "tracks": 1,
+                    "last_seen": "2026-12-07 16:34:55"
+                }
+            ],
+            "session_types": [
+                {
+                    "session": "Qualifying",
+                    "entries": 1,
+                    "best_lap": 107977
                 }
             ]
         },
@@ -159905,12 +160020,12 @@
         {
             "car_model": 35,
             "car_name": "McLaren 720S GT3 Evo 2023",
-            "drivers": 6,
-            "entries": 201,
+            "drivers": 7,
+            "entries": 202,
             "best_lap": 84940,
             "best_driver": "Ekaterina Brysina",
             "best_track": "brands_hatch",
-            "avg_lap": 114257
+            "avg_lap": 114226
         },
         {
             "car_model": 20,
@@ -160067,12 +160182,12 @@
         {
             "car_model": 35,
             "car_name": "McLaren 720S GT3 Evo 2023",
-            "drivers": 375,
-            "entries": 832,
+            "drivers": 376,
+            "entries": 833,
             "best_lap": 83802,
             "best_driver": "Isaac Melvatron",
             "best_track": "brands_hatch",
-            "avg_lap": 130524
+            "avg_lap": 130497
         },
         {
             "car_model": 21,
@@ -160595,6 +160710,26 @@
             "servers_count": 1,
             "first_seen": "2026-12-06 23:22:09",
             "last_seen": "2026-12-06 23:22:09"
+        },
+        {
+            "driver": "pier bonato",
+            "safety_score": 61.0,
+            "grade": "C",
+            "confidence": "very_low",
+            "total_laps": 6,
+            "valid_laps": 2,
+            "invalid_laps": 4,
+            "valid_lap_ratio": 0.333,
+            "penalties_count": 0,
+            "post_race_penalties_count": 0,
+            "invalid_laps_per_100": 66.67,
+            "penalties_per_100": 0.0,
+            "post_race_penalties_per_100": 0.0,
+            "sessions_count": 1,
+            "tracks_count": 1,
+            "servers_count": 1,
+            "first_seen": "2026-12-07 16:34:55",
+            "last_seen": "2026-12-07 16:34:55"
         },
         {
             "driver": "Ilya Zalupin",
@@ -178177,6 +178312,26 @@
             "servers_count": 1,
             "first_seen": "2026-06-04 23:18:20",
             "last_seen": "2026-06-04 23:18:20"
+        },
+        {
+            "driver": "pier bonato",
+            "safety_score": 61.0,
+            "grade": "C",
+            "confidence": "very_low",
+            "total_laps": 6,
+            "valid_laps": 2,
+            "invalid_laps": 4,
+            "valid_lap_ratio": 0.333,
+            "penalties_count": 0,
+            "post_race_penalties_count": 0,
+            "invalid_laps_per_100": 66.67,
+            "penalties_per_100": 0.0,
+            "post_race_penalties_per_100": 0.0,
+            "sessions_count": 1,
+            "tracks_count": 1,
+            "servers_count": 1,
+            "first_seen": "2026-12-07 16:34:55",
+            "last_seen": "2026-12-07 16:34:55"
         },
         {
             "driver": "Nikita Petrov",
