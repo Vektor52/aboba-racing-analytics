@@ -1,8 +1,8 @@
 {
     "meta": {
-        "generated_at": "2026-12-08 21:39:49",
+        "generated_at": "2026-12-08 22:39:49",
         "activity_window_days": 90,
-        "active_cutoff": "2026-09-09 21:39:49",
+        "active_cutoff": "2026-09-09 22:39:49",
         "data_source": "SQLite",
         "safety_model": "v1_5_laps_penalties_clean_mileage_bonus_legend_ladder",
         "excluded_server_name_parts": [
@@ -20,26 +20,26 @@
         "privacy": "steam_id_server_id_and_local_paths_removed"
     },
     "site_stats": {
-        "drivers_total": 1546,
-        "drivers_active": 18,
+        "drivers_total": 1550,
+        "drivers_active": 22,
         "drivers_inactive": 1528,
         "servers_total": 5,
         "tracks_total": 8,
-        "sessions_total": 1625,
-        "sessions_last_7_days": 28,
-        "new_drivers_last_7_days": 9,
-        "lap_entries_total": 3168,
+        "sessions_total": 1626,
+        "sessions_last_7_days": 29,
+        "new_drivers_last_7_days": 13,
+        "lap_entries_total": 3173,
         "cars_total": 31,
-        "safety_laps_total": 24444,
+        "safety_laps_total": 24476,
         "safety_penalties_total": 709,
         "trusted_drivers_total": 0,
         "risky_drivers_total": 0,
-        "last_activity": "2026-12-08 18:11:39",
+        "last_activity": "2026-12-08 22:35:05",
         "top_track": "spa",
         "top_track_sessions": 629,
         "top_car_model": 35,
         "top_car_name": "McLaren 720S GT3 Evo 2023",
-        "top_car_entries": 203
+        "top_car_entries": 204
     },
     "servers": [
         {
@@ -58,10 +58,10 @@
         },
         {
             "server_name": "Brands Hatch",
-            "sessions_count": 216,
+            "sessions_count": 217,
             "tracks_count": 5,
             "first_seen": "2026-06-18 22:16:39",
-            "last_seen": "2026-12-06 23:22:09"
+            "last_seen": "2026-12-08 22:35:05"
         },
         {
             "server_name": "MONZA",
@@ -87,9 +87,9 @@
         },
         {
             "track": "brands_hatch",
-            "sessions_count": 176,
+            "sessions_count": 177,
             "first_seen": "2026-06-21 20:49:40",
-            "last_seen": "2026-12-06 23:22:09"
+            "last_seen": "2026-12-08 22:35:05"
         },
         {
             "track": "cota",
@@ -129,9 +129,9 @@
         }
     ],
     "activity_summary": {
-        "sessions": 1625,
+        "sessions": 1626,
         "drivers": 226,
-        "laps": 24444,
+        "laps": 24476,
         "servers": 5,
         "tracks": 8,
         "cars": 31,
@@ -1186,12 +1186,12 @@
         },
         {
             "date": "2026-12-08",
-            "sessions": 1,
-            "drivers": 0,
-            "laps": 0,
-            "servers": 1,
-            "tracks": 1,
-            "entries": 0
+            "sessions": 2,
+            "drivers": 4,
+            "laps": 32,
+            "servers": 2,
+            "tracks": 2,
+            "entries": 5
         }
     ],
     "activity_by_server": [
@@ -1227,13 +1227,13 @@
         },
         {
             "server_name": "Brands Hatch",
-            "sessions": 216,
-            "drivers": 110,
-            "laps": 1928,
+            "sessions": 217,
+            "drivers": 114,
+            "laps": 1960,
             "tracks": 5,
-            "entries": 221,
+            "entries": 226,
             "first_seen": "2026-06-18 22:16:39",
-            "last_seen": "2026-12-06 23:22:09"
+            "last_seen": "2026-12-08 22:35:05"
         },
         {
             "server_name": "ABOBA RACING Nordschleife GP /VOLGA-RUS/",
@@ -1282,14 +1282,14 @@
         },
         {
             "track": "brands_hatch",
-            "sessions": 176,
-            "drivers": 91,
-            "laps": 1696,
+            "sessions": 177,
+            "drivers": 95,
+            "laps": 1728,
             "servers": 1,
-            "entries": 189,
+            "entries": 194,
             "best_lap": 83802,
             "best_driver": "Isaac Melvatron",
-            "last_seen": "2026-12-06 23:22:09"
+            "last_seen": "2026-12-08 22:35:05"
         },
         {
             "track": "nurburgring_24h",
@@ -1346,9 +1346,9 @@
         },
         {
             "session_type": "Qualifying",
-            "sessions": 436,
-            "entries": 1354,
-            "drivers": 959,
+            "sessions": 437,
+            "entries": 1359,
+            "drivers": 963,
             "best_lap": 84185
         },
         {
@@ -1377,27 +1377,27 @@
         {
             "car_model": 35,
             "car_name": "McLaren 720S GT3 Evo 2023",
-            "entries": 834,
-            "sessions": 455,
-            "drivers": 376,
+            "entries": 835,
+            "sessions": 456,
+            "drivers": 377,
             "tracks": 7,
             "best_lap": 83802
         },
         {
             "car_model": 30,
             "car_name": "BMW M4 GT3",
-            "entries": 537,
-            "sessions": 317,
-            "drivers": 271,
+            "entries": 538,
+            "sessions": 318,
+            "drivers": 272,
             "tracks": 7,
             "best_lap": 84355
         },
         {
             "car_model": 32,
             "car_name": "Ferrari 296 GT3",
-            "entries": 461,
-            "sessions": 302,
-            "drivers": 266,
+            "entries": 462,
+            "sessions": 303,
+            "drivers": 267,
             "tracks": 7,
             "best_lap": 85230
         },
@@ -1413,11 +1413,11 @@
         {
             "car_model": 36,
             "car_name": "Ford Mustang GT3",
-            "entries": 174,
-            "sessions": 140,
-            "drivers": 71,
+            "entries": 175,
+            "sessions": 141,
+            "drivers": 72,
             "tracks": 6,
-            "best_lap": 86172
+            "best_lap": 85392
         },
         {
             "car_model": 23,
@@ -1501,6 +1501,15 @@
             "best_lap": 94760
         },
         {
+            "car_model": 33,
+            "car_name": "Lamborghini Huracan Evo2",
+            "entries": 38,
+            "sessions": 35,
+            "drivers": 27,
+            "tracks": 4,
+            "best_lap": 85892
+        },
+        {
             "car_model": 8,
             "car_name": "Bentley Continental GT3 2018",
             "entries": 37,
@@ -1508,15 +1517,6 @@
             "drivers": 12,
             "tracks": 4,
             "best_lap": 87230
-        },
-        {
-            "car_model": 33,
-            "car_name": "Lamborghini Huracan Evo2",
-            "entries": 37,
-            "sessions": 34,
-            "drivers": 26,
-            "tracks": 4,
-            "best_lap": 85892
         },
         {
             "car_model": 16,
@@ -2771,7 +2771,7 @@
             "weekday_number": 2,
             "weekday": "Tuesday",
             "hour": 22,
-            "sessions": 32,
+            "sessions": 33,
             "servers": 5,
             "tracks": 6
         },
@@ -2873,6 +2873,18 @@
         }
     ],
     "activity_detail": [
+        {
+            "date": "2026-12-08",
+            "server_name": "Brands Hatch",
+            "track": "brands_hatch",
+            "session_type": "Qualifying",
+            "sessions": 1,
+            "entries": 5,
+            "drivers": 4,
+            "laps": 32,
+            "best_lap": 85070,
+            "best_driver": "Konstantin Repys [R.S.K.]"
+        },
         {
             "date": "2026-12-07",
             "server_name": "MONZA",
@@ -7364,6 +7376,18 @@
             "entries_count": 9
         },
         {
+            "driver": "Artem Sodon [R.S.K.]",
+            "first_seen": "2026-12-08 22:35:05",
+            "last_seen": "2026-12-08 22:35:05",
+            "days_since_last_seen": 0,
+            "active": true,
+            "sessions_count": 1,
+            "tracks_count": 1,
+            "servers_count": 1,
+            "cars_count": 1,
+            "entries_count": 1
+        },
+        {
             "driver": "Christian Falavena [DT]",
             "first_seen": "2026-12-06 23:22:09",
             "last_seen": "2026-12-06 23:22:09",
@@ -7448,6 +7472,30 @@
             "entries_count": 1
         },
         {
+            "driver": "Ivan Belehov",
+            "first_seen": "2026-12-08 22:35:05",
+            "last_seen": "2026-12-08 22:35:05",
+            "days_since_last_seen": 0,
+            "active": true,
+            "sessions_count": 1,
+            "tracks_count": 1,
+            "servers_count": 1,
+            "cars_count": 1,
+            "entries_count": 1
+        },
+        {
+            "driver": "Konstantin Repys [R.S.K.]",
+            "first_seen": "2026-12-08 22:35:05",
+            "last_seen": "2026-12-08 22:35:05",
+            "days_since_last_seen": 0,
+            "active": true,
+            "sessions_count": 1,
+            "tracks_count": 1,
+            "servers_count": 1,
+            "cars_count": 2,
+            "entries_count": 2
+        },
+        {
             "driver": "Nicolò Crepaldi",
             "first_seen": "2026-12-06 23:22:09",
             "last_seen": "2026-12-06 23:22:09",
@@ -7464,6 +7512,18 @@
             "first_seen": "2026-09-11 01:01:51",
             "last_seen": "2026-09-11 01:01:51",
             "days_since_last_seen": 88,
+            "active": true,
+            "sessions_count": 1,
+            "tracks_count": 1,
+            "servers_count": 1,
+            "cars_count": 1,
+            "entries_count": 1
+        },
+        {
+            "driver": "Petr Milyudin [R.S.K.]",
+            "first_seen": "2026-12-08 22:35:05",
+            "last_seen": "2026-12-08 22:35:05",
+            "days_since_last_seen": 0,
             "active": true,
             "sessions_count": 1,
             "tracks_count": 1,
@@ -26114,6 +26174,46 @@
             "favorite_car_name": "McLaren 720S GT3 Evo 2023"
         },
         {
+            "driver": "Konstantin Repys [R.S.K.]",
+            "active": true,
+            "first_seen": "2026-12-08 22:35:05",
+            "last_seen": "2026-12-08 22:35:05",
+            "days_since_last_seen": 0,
+            "sessions_count": 1,
+            "tracks_count": 1,
+            "servers_count": 1,
+            "cars_count": 2,
+            "entries_count": 2,
+            "best_lap": 85070,
+            "best_track": "brands_hatch",
+            "best_session": "Qualifying",
+            "best_car_model": 35,
+            "best_car_name": "McLaren 720S GT3 Evo 2023",
+            "favorite_track": "brands_hatch",
+            "favorite_car_model": 35,
+            "favorite_car_name": "McLaren 720S GT3 Evo 2023"
+        },
+        {
+            "driver": "Ivan Belehov",
+            "active": true,
+            "first_seen": "2026-12-08 22:35:05",
+            "last_seen": "2026-12-08 22:35:05",
+            "days_since_last_seen": 0,
+            "sessions_count": 1,
+            "tracks_count": 1,
+            "servers_count": 1,
+            "cars_count": 1,
+            "entries_count": 1,
+            "best_lap": 85392,
+            "best_track": "brands_hatch",
+            "best_session": "Qualifying",
+            "best_car_model": 36,
+            "best_car_name": "Ford Mustang GT3",
+            "favorite_track": "brands_hatch",
+            "favorite_car_model": 36,
+            "favorite_car_name": "Ford Mustang GT3"
+        },
+        {
             "driver": "Sergey Guk",
             "active": true,
             "first_seen": "2026-06-14 23:12:32",
@@ -26174,6 +26274,26 @@
             "favorite_car_name": "Jaguar G3"
         },
         {
+            "driver": "Artem Sodon [R.S.K.]",
+            "active": true,
+            "first_seen": "2026-12-08 22:35:05",
+            "last_seen": "2026-12-08 22:35:05",
+            "days_since_last_seen": 0,
+            "sessions_count": 1,
+            "tracks_count": 1,
+            "servers_count": 1,
+            "cars_count": 1,
+            "entries_count": 1,
+            "best_lap": 87647,
+            "best_track": "brands_hatch",
+            "best_session": "Qualifying",
+            "best_car_model": 33,
+            "best_car_name": "Lamborghini Huracan Evo2",
+            "favorite_track": "brands_hatch",
+            "favorite_car_model": 33,
+            "favorite_car_name": "Lamborghini Huracan Evo2"
+        },
+        {
             "driver": "Nicolò Crepaldi",
             "active": true,
             "first_seen": "2026-12-06 23:22:09",
@@ -26192,6 +26312,26 @@
             "favorite_track": "brands_hatch",
             "favorite_car_model": 20,
             "favorite_car_name": "AMR V8 Vantage (2019)"
+        },
+        {
+            "driver": "Petr Milyudin [R.S.K.]",
+            "active": true,
+            "first_seen": "2026-12-08 22:35:05",
+            "last_seen": "2026-12-08 22:35:05",
+            "days_since_last_seen": 0,
+            "sessions_count": 1,
+            "tracks_count": 1,
+            "servers_count": 1,
+            "cars_count": 1,
+            "entries_count": 1,
+            "best_lap": 89640,
+            "best_track": "brands_hatch",
+            "best_session": "Qualifying",
+            "best_car_model": 32,
+            "best_car_name": "Ferrari 296 GT3",
+            "favorite_track": "brands_hatch",
+            "favorite_car_model": 32,
+            "favorite_car_name": "Ferrari 296 GT3"
         },
         {
             "driver": "Andrei D1ver",
@@ -57290,6 +57430,68 @@
             ]
         },
         {
+            "driver": "Artem Sodon [R.S.K.]",
+            "active": true,
+            "first_seen": "2026-12-08 22:35:05",
+            "last_seen": "2026-12-08 22:35:05",
+            "days_since_last_seen": 0,
+            "sessions_count": 1,
+            "tracks_count": 1,
+            "servers_count": 1,
+            "cars_count": 1,
+            "entries_count": 1,
+            "total_laps": 10,
+            "valid_laps": 4,
+            "invalid_laps": 6,
+            "best_lap": 87647,
+            "best_track": "brands_hatch",
+            "best_session": "Qualifying",
+            "best_car_model": 33,
+            "best_car_name": "Lamborghini Huracan Evo2",
+            "favorite_track": "brands_hatch",
+            "favorite_car_model": 33,
+            "favorite_car_name": "Lamborghini Huracan Evo2",
+            "track_bests": [
+                {
+                    "track": "brands_hatch",
+                    "best_lap": 87647,
+                    "sector1": 28187,
+                    "sector2": 22497,
+                    "sector3": 36675,
+                    "car_model": 33,
+                    "car_name": "Lamborghini Huracan Evo2",
+                    "session": "Qualifying",
+                    "server_name": "Brands Hatch",
+                    "session_date": "2026-12-08 22:35:05"
+                }
+            ],
+            "car_usage": [
+                {
+                    "car_model": 33,
+                    "car_name": "Lamborghini Huracan Evo2",
+                    "entries": 1,
+                    "tracks": 1,
+                    "best_lap": 87647,
+                    "best_track": "brands_hatch"
+                }
+            ],
+            "server_usage": [
+                {
+                    "server_name": "Brands Hatch",
+                    "entries": 1,
+                    "tracks": 1,
+                    "last_seen": "2026-12-08 22:35:05"
+                }
+            ],
+            "session_types": [
+                {
+                    "session": "Qualifying",
+                    "entries": 1,
+                    "best_lap": 87647
+                }
+            ]
+        },
+        {
             "driver": "Christian Falavena [DT]",
             "active": true,
             "first_seen": "2026-12-06 23:22:09",
@@ -57929,6 +58131,138 @@
             ]
         },
         {
+            "driver": "Ivan Belehov",
+            "active": true,
+            "first_seen": "2026-12-08 22:35:05",
+            "last_seen": "2026-12-08 22:35:05",
+            "days_since_last_seen": 0,
+            "sessions_count": 1,
+            "tracks_count": 1,
+            "servers_count": 1,
+            "cars_count": 1,
+            "entries_count": 1,
+            "total_laps": 4,
+            "valid_laps": 3,
+            "invalid_laps": 1,
+            "best_lap": 85392,
+            "best_track": "brands_hatch",
+            "best_session": "Qualifying",
+            "best_car_model": 36,
+            "best_car_name": "Ford Mustang GT3",
+            "favorite_track": "brands_hatch",
+            "favorite_car_model": 36,
+            "favorite_car_name": "Ford Mustang GT3",
+            "track_bests": [
+                {
+                    "track": "brands_hatch",
+                    "best_lap": 85392,
+                    "sector1": 27600,
+                    "sector2": 21992,
+                    "sector3": 35687,
+                    "car_model": 36,
+                    "car_name": "Ford Mustang GT3",
+                    "session": "Qualifying",
+                    "server_name": "Brands Hatch",
+                    "session_date": "2026-12-08 22:35:05"
+                }
+            ],
+            "car_usage": [
+                {
+                    "car_model": 36,
+                    "car_name": "Ford Mustang GT3",
+                    "entries": 1,
+                    "tracks": 1,
+                    "best_lap": 85392,
+                    "best_track": "brands_hatch"
+                }
+            ],
+            "server_usage": [
+                {
+                    "server_name": "Brands Hatch",
+                    "entries": 1,
+                    "tracks": 1,
+                    "last_seen": "2026-12-08 22:35:05"
+                }
+            ],
+            "session_types": [
+                {
+                    "session": "Qualifying",
+                    "entries": 1,
+                    "best_lap": 85392
+                }
+            ]
+        },
+        {
+            "driver": "Konstantin Repys [R.S.K.]",
+            "active": true,
+            "first_seen": "2026-12-08 22:35:05",
+            "last_seen": "2026-12-08 22:35:05",
+            "days_since_last_seen": 0,
+            "sessions_count": 1,
+            "tracks_count": 1,
+            "servers_count": 1,
+            "cars_count": 2,
+            "entries_count": 2,
+            "total_laps": 9,
+            "valid_laps": 5,
+            "invalid_laps": 4,
+            "best_lap": 85070,
+            "best_track": "brands_hatch",
+            "best_session": "Qualifying",
+            "best_car_model": 35,
+            "best_car_name": "McLaren 720S GT3 Evo 2023",
+            "favorite_track": "brands_hatch",
+            "favorite_car_model": 35,
+            "favorite_car_name": "McLaren 720S GT3 Evo 2023",
+            "track_bests": [
+                {
+                    "track": "brands_hatch",
+                    "best_lap": 85070,
+                    "sector1": 27522,
+                    "sector2": 21957,
+                    "sector3": 35447,
+                    "car_model": 35,
+                    "car_name": "McLaren 720S GT3 Evo 2023",
+                    "session": "Qualifying",
+                    "server_name": "Brands Hatch",
+                    "session_date": "2026-12-08 22:35:05"
+                }
+            ],
+            "car_usage": [
+                {
+                    "car_model": 35,
+                    "car_name": "McLaren 720S GT3 Evo 2023",
+                    "entries": 1,
+                    "tracks": 1,
+                    "best_lap": 85070,
+                    "best_track": "brands_hatch"
+                },
+                {
+                    "car_model": 30,
+                    "car_name": "BMW M4 GT3",
+                    "entries": 1,
+                    "tracks": 1,
+                    "best_lap": 85647,
+                    "best_track": "brands_hatch"
+                }
+            ],
+            "server_usage": [
+                {
+                    "server_name": "Brands Hatch",
+                    "entries": 2,
+                    "tracks": 1,
+                    "last_seen": "2026-12-08 22:35:05"
+                }
+            ],
+            "session_types": [
+                {
+                    "session": "Qualifying",
+                    "entries": 2,
+                    "best_lap": 85070
+                }
+            ]
+        },
+        {
             "driver": "Nicolò Crepaldi",
             "active": true,
             "first_seen": "2026-12-06 23:22:09",
@@ -58049,6 +58383,68 @@
                     "session": "Qualifying",
                     "entries": 1,
                     "best_lap": 111022
+                }
+            ]
+        },
+        {
+            "driver": "Petr Milyudin [R.S.K.]",
+            "active": true,
+            "first_seen": "2026-12-08 22:35:05",
+            "last_seen": "2026-12-08 22:35:05",
+            "days_since_last_seen": 0,
+            "sessions_count": 1,
+            "tracks_count": 1,
+            "servers_count": 1,
+            "cars_count": 1,
+            "entries_count": 1,
+            "total_laps": 9,
+            "valid_laps": 4,
+            "invalid_laps": 5,
+            "best_lap": 89640,
+            "best_track": "brands_hatch",
+            "best_session": "Qualifying",
+            "best_car_model": 32,
+            "best_car_name": "Ferrari 296 GT3",
+            "favorite_track": "brands_hatch",
+            "favorite_car_model": 32,
+            "favorite_car_name": "Ferrari 296 GT3",
+            "track_bests": [
+                {
+                    "track": "brands_hatch",
+                    "best_lap": 89640,
+                    "sector1": 28380,
+                    "sector2": 22787,
+                    "sector3": 37535,
+                    "car_model": 32,
+                    "car_name": "Ferrari 296 GT3",
+                    "session": "Qualifying",
+                    "server_name": "Brands Hatch",
+                    "session_date": "2026-12-08 22:35:05"
+                }
+            ],
+            "car_usage": [
+                {
+                    "car_model": 32,
+                    "car_name": "Ferrari 296 GT3",
+                    "entries": 1,
+                    "tracks": 1,
+                    "best_lap": 89640,
+                    "best_track": "brands_hatch"
+                }
+            ],
+            "server_usage": [
+                {
+                    "server_name": "Brands Hatch",
+                    "entries": 1,
+                    "tracks": 1,
+                    "last_seen": "2026-12-08 22:35:05"
+                }
+            ],
+            "session_types": [
+                {
+                    "session": "Qualifying",
+                    "entries": 1,
+                    "best_lap": 89640
                 }
             ]
         },
@@ -160029,12 +160425,32 @@
         {
             "car_model": 35,
             "car_name": "McLaren 720S GT3 Evo 2023",
-            "drivers": 7,
-            "entries": 203,
+            "drivers": 8,
+            "entries": 204,
             "best_lap": 84940,
             "best_driver": "Ekaterina Brysina",
             "best_track": "brands_hatch",
-            "avg_lap": 114202
+            "avg_lap": 114059
+        },
+        {
+            "car_model": 36,
+            "car_name": "Ford Mustang GT3",
+            "drivers": 2,
+            "entries": 47,
+            "best_lap": 85392,
+            "best_driver": "Ivan Belehov",
+            "best_track": "brands_hatch",
+            "avg_lap": 109880
+        },
+        {
+            "car_model": 30,
+            "car_name": "BMW M4 GT3",
+            "drivers": 5,
+            "entries": 30,
+            "best_lap": 85647,
+            "best_driver": "Konstantin Repys [R.S.K.]",
+            "best_track": "brands_hatch",
+            "avg_lap": 135645
         },
         {
             "car_model": 20,
@@ -160067,24 +160483,24 @@
             "avg_lap": 91220
         },
         {
-            "car_model": 36,
-            "car_name": "Ford Mustang GT3",
+            "car_model": 33,
+            "car_name": "Lamborghini Huracan Evo2",
             "drivers": 1,
-            "entries": 46,
-            "best_lap": 88170,
-            "best_driver": "Sergey Guk",
+            "entries": 1,
+            "best_lap": 87647,
+            "best_driver": "Artem Sodon [R.S.K.]",
             "best_track": "brands_hatch",
-            "avg_lap": 110412
+            "avg_lap": 87647
         },
         {
-            "car_model": 30,
-            "car_name": "BMW M4 GT3",
-            "drivers": 4,
-            "entries": 29,
-            "best_lap": 90630,
-            "best_driver": "Sergey Guk",
+            "car_model": 32,
+            "car_name": "Ferrari 296 GT3",
+            "drivers": 6,
+            "entries": 12,
+            "best_lap": 89640,
+            "best_driver": "Petr Milyudin [R.S.K.]",
             "best_track": "brands_hatch",
-            "avg_lap": 137369
+            "avg_lap": 114839
         },
         {
             "car_model": 34,
@@ -160115,16 +160531,6 @@
             "best_driver": "Sergey Guk",
             "best_track": "zolder",
             "avg_lap": 93635
-        },
-        {
-            "car_model": 32,
-            "car_name": "Ferrari 296 GT3",
-            "drivers": 5,
-            "entries": 11,
-            "best_lap": 93507,
-            "best_driver": "Andrei D1ver",
-            "best_track": "zolder",
-            "avg_lap": 117130
         },
         {
             "car_model": 1,
@@ -160191,12 +160597,12 @@
         {
             "car_model": 35,
             "car_name": "McLaren 720S GT3 Evo 2023",
-            "drivers": 376,
-            "entries": 834,
+            "drivers": 377,
+            "entries": 835,
             "best_lap": 83802,
             "best_driver": "Isaac Melvatron",
             "best_track": "brands_hatch",
-            "avg_lap": 130472
+            "avg_lap": 130417
         },
         {
             "car_model": 21,
@@ -160211,22 +160617,32 @@
         {
             "car_model": 30,
             "car_name": "BMW M4 GT3",
-            "drivers": 271,
-            "entries": 537,
+            "drivers": 272,
+            "entries": 538,
             "best_lap": 84355,
             "best_driver": "Guille Monge",
             "best_track": "brands_hatch",
-            "avg_lap": 146459
+            "avg_lap": 146346
         },
         {
             "car_model": 32,
             "car_name": "Ferrari 296 GT3",
-            "drivers": 266,
-            "entries": 461,
+            "drivers": 267,
+            "entries": 462,
             "best_lap": 85230,
             "best_driver": "Raf Rigor",
             "best_track": "brands_hatch",
-            "avg_lap": 138499
+            "avg_lap": 138393
+        },
+        {
+            "car_model": 36,
+            "car_name": "Ford Mustang GT3",
+            "drivers": 72,
+            "entries": 175,
+            "best_lap": 85392,
+            "best_driver": "Ivan Belehov",
+            "best_track": "brands_hatch",
+            "avg_lap": 131655
         },
         {
             "car_model": 34,
@@ -160251,22 +160667,12 @@
         {
             "car_model": 33,
             "car_name": "Lamborghini Huracan Evo2",
-            "drivers": 26,
-            "entries": 37,
+            "drivers": 27,
+            "entries": 38,
             "best_lap": 85892,
             "best_driver": "Alexander Okmark",
             "best_track": "brands_hatch",
-            "avg_lap": 129400
-        },
-        {
-            "car_model": 36,
-            "car_name": "Ford Mustang GT3",
-            "drivers": 71,
-            "entries": 174,
-            "best_lap": 86172,
-            "best_driver": "Jordan Oakley",
-            "best_track": "brands_hatch",
-            "avg_lap": 131921
+            "avg_lap": 128301
         },
         {
             "car_model": 20,
@@ -160501,6 +160907,26 @@
     ],
     "active_safety_rating": [
         {
+            "driver": "Ivan Belehov",
+            "safety_score": 85.0,
+            "grade": "A",
+            "confidence": "very_low",
+            "total_laps": 4,
+            "valid_laps": 3,
+            "invalid_laps": 1,
+            "valid_lap_ratio": 0.75,
+            "penalties_count": 0,
+            "post_race_penalties_count": 0,
+            "invalid_laps_per_100": 25.0,
+            "penalties_per_100": 0.0,
+            "post_race_penalties_per_100": 0.0,
+            "sessions_count": 1,
+            "tracks_count": 1,
+            "servers_count": 1,
+            "first_seen": "2026-12-08 22:35:05",
+            "last_seen": "2026-12-08 22:35:05"
+        },
+        {
             "driver": "Sergey Guk",
             "safety_score": 84.2,
             "grade": "B",
@@ -160601,6 +161027,26 @@
             "last_seen": "2026-12-04 18:50:02"
         },
         {
+            "driver": "Konstantin Repys [R.S.K.]",
+            "safety_score": 74.3,
+            "grade": "C",
+            "confidence": "very_low",
+            "total_laps": 9,
+            "valid_laps": 5,
+            "invalid_laps": 4,
+            "valid_lap_ratio": 0.556,
+            "penalties_count": 0,
+            "post_race_penalties_count": 0,
+            "invalid_laps_per_100": 44.44,
+            "penalties_per_100": 0.0,
+            "post_race_penalties_per_100": 0.0,
+            "sessions_count": 1,
+            "tracks_count": 1,
+            "servers_count": 1,
+            "first_seen": "2026-12-08 22:35:05",
+            "last_seen": "2026-12-08 22:35:05"
+        },
+        {
             "driver": "Egor Arbuzov",
             "safety_score": 70.1,
             "grade": "C",
@@ -160679,6 +161125,46 @@
             "servers_count": 1,
             "first_seen": "2026-09-12 17:44:59",
             "last_seen": "2026-09-13 07:45:51"
+        },
+        {
+            "driver": "Petr Milyudin [R.S.K.]",
+            "safety_score": 67.7,
+            "grade": "C",
+            "confidence": "very_low",
+            "total_laps": 9,
+            "valid_laps": 4,
+            "invalid_laps": 5,
+            "valid_lap_ratio": 0.444,
+            "penalties_count": 0,
+            "post_race_penalties_count": 0,
+            "invalid_laps_per_100": 55.56,
+            "penalties_per_100": 0.0,
+            "post_race_penalties_per_100": 0.0,
+            "sessions_count": 1,
+            "tracks_count": 1,
+            "servers_count": 1,
+            "first_seen": "2026-12-08 22:35:05",
+            "last_seen": "2026-12-08 22:35:05"
+        },
+        {
+            "driver": "Artem Sodon [R.S.K.]",
+            "safety_score": 66.0,
+            "grade": "C",
+            "confidence": "very_low",
+            "total_laps": 10,
+            "valid_laps": 4,
+            "invalid_laps": 6,
+            "valid_lap_ratio": 0.4,
+            "penalties_count": 0,
+            "post_race_penalties_count": 0,
+            "invalid_laps_per_100": 60.0,
+            "penalties_per_100": 0.0,
+            "post_race_penalties_per_100": 0.0,
+            "sessions_count": 1,
+            "tracks_count": 1,
+            "servers_count": 1,
+            "first_seen": "2026-12-08 22:35:05",
+            "last_seen": "2026-12-08 22:35:05"
         },
         {
             "driver": "Akio Kholmukhamedov",
@@ -164681,6 +165167,26 @@
             "servers_count": 1,
             "first_seen": "2026-06-20 23:07:57",
             "last_seen": "2026-06-20 23:07:57"
+        },
+        {
+            "driver": "Ivan Belehov",
+            "safety_score": 85.0,
+            "grade": "A",
+            "confidence": "very_low",
+            "total_laps": 4,
+            "valid_laps": 3,
+            "invalid_laps": 1,
+            "valid_lap_ratio": 0.75,
+            "penalties_count": 0,
+            "post_race_penalties_count": 0,
+            "invalid_laps_per_100": 25.0,
+            "penalties_per_100": 0.0,
+            "post_race_penalties_per_100": 0.0,
+            "sessions_count": 1,
+            "tracks_count": 1,
+            "servers_count": 1,
+            "first_seen": "2026-12-08 22:35:05",
+            "last_seen": "2026-12-08 22:35:05"
         },
         {
             "driver": "Jerimba Resende",
@@ -169883,6 +170389,26 @@
             "last_seen": "2026-07-11 21:15:24"
         },
         {
+            "driver": "Konstantin Repys [R.S.K.]",
+            "safety_score": 74.3,
+            "grade": "C",
+            "confidence": "very_low",
+            "total_laps": 9,
+            "valid_laps": 5,
+            "invalid_laps": 4,
+            "valid_lap_ratio": 0.556,
+            "penalties_count": 0,
+            "post_race_penalties_count": 0,
+            "invalid_laps_per_100": 44.44,
+            "penalties_per_100": 0.0,
+            "post_race_penalties_per_100": 0.0,
+            "sessions_count": 1,
+            "tracks_count": 1,
+            "servers_count": 1,
+            "first_seen": "2026-12-08 22:35:05",
+            "last_seen": "2026-12-08 22:35:05"
+        },
+        {
             "driver": "Max Verstappen",
             "safety_score": 74.3,
             "grade": "C",
@@ -174083,6 +174609,26 @@
             "last_seen": "2026-06-16 21:47:37"
         },
         {
+            "driver": "Petr Milyudin [R.S.K.]",
+            "safety_score": 67.7,
+            "grade": "C",
+            "confidence": "very_low",
+            "total_laps": 9,
+            "valid_laps": 4,
+            "invalid_laps": 5,
+            "valid_lap_ratio": 0.444,
+            "penalties_count": 0,
+            "post_race_penalties_count": 0,
+            "invalid_laps_per_100": 55.56,
+            "penalties_per_100": 0.0,
+            "post_race_penalties_per_100": 0.0,
+            "sessions_count": 1,
+            "tracks_count": 1,
+            "servers_count": 1,
+            "first_seen": "2026-12-08 22:35:05",
+            "last_seen": "2026-12-08 22:35:05"
+        },
+        {
             "driver": "Rookie .",
             "safety_score": 67.7,
             "grade": "C",
@@ -175101,6 +175647,26 @@
             "servers_count": 1,
             "first_seen": "2026-06-04 22:53:14",
             "last_seen": "2026-06-04 23:18:20"
+        },
+        {
+            "driver": "Artem Sodon [R.S.K.]",
+            "safety_score": 66.0,
+            "grade": "C",
+            "confidence": "very_low",
+            "total_laps": 10,
+            "valid_laps": 4,
+            "invalid_laps": 6,
+            "valid_lap_ratio": 0.4,
+            "penalties_count": 0,
+            "post_race_penalties_count": 0,
+            "invalid_laps_per_100": 60.0,
+            "penalties_per_100": 0.0,
+            "post_race_penalties_per_100": 0.0,
+            "sessions_count": 1,
+            "tracks_count": 1,
+            "servers_count": 1,
+            "first_seen": "2026-12-08 22:35:05",
+            "last_seen": "2026-12-08 22:35:05"
         },
         {
             "driver": "Bernardo Batudo",
