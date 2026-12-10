@@ -1,8 +1,8 @@
 {
     "meta": {
-        "generated_at": "2026-12-10 11:39:54",
+        "generated_at": "2026-12-10 12:39:49",
         "activity_window_days": 90,
-        "active_cutoff": "2026-09-11 11:39:54",
+        "active_cutoff": "2026-09-11 12:39:49",
         "data_source": "SQLite",
         "safety_model": "v1_5_laps_penalties_clean_mileage_bonus_legend_ladder",
         "excluded_server_name_parts": [
@@ -20,21 +20,21 @@
         "privacy": "steam_id_server_id_and_local_paths_removed"
     },
     "site_stats": {
-        "drivers_total": 1551,
-        "drivers_active": 21,
+        "drivers_total": 1552,
+        "drivers_active": 22,
         "drivers_inactive": 1530,
         "servers_total": 5,
         "tracks_total": 8,
-        "sessions_total": 1630,
-        "sessions_last_7_days": 32,
-        "new_drivers_last_7_days": 14,
-        "lap_entries_total": 3178,
+        "sessions_total": 1631,
+        "sessions_last_7_days": 33,
+        "new_drivers_last_7_days": 15,
+        "lap_entries_total": 3179,
         "cars_total": 31,
-        "safety_laps_total": 24518,
+        "safety_laps_total": 24528,
         "safety_penalties_total": 709,
         "trusted_drivers_total": 0,
         "risky_drivers_total": 0,
-        "last_activity": "2026-12-09 16:10:05",
+        "last_activity": "2026-12-10 12:30:38",
         "top_track": "spa",
         "top_track_sessions": 629,
         "top_car_model": 35,
@@ -58,10 +58,10 @@
         },
         {
             "server_name": "Brands Hatch",
-            "sessions_count": 219,
+            "sessions_count": 220,
             "tracks_count": 5,
             "first_seen": "2026-06-18 22:16:39",
-            "last_seen": "2026-12-08 23:02:19"
+            "last_seen": "2026-12-10 12:30:38"
         },
         {
             "server_name": "MONZA",
@@ -87,9 +87,9 @@
         },
         {
             "track": "brands_hatch",
-            "sessions_count": 179,
+            "sessions_count": 180,
             "first_seen": "2026-06-21 20:49:40",
-            "last_seen": "2026-12-08 23:02:19"
+            "last_seen": "2026-12-10 12:30:38"
         },
         {
             "track": "cota",
@@ -129,15 +129,15 @@
         }
     ],
     "activity_summary": {
-        "sessions": 1630,
+        "sessions": 1631,
         "drivers": 226,
-        "laps": 24518,
+        "laps": 24528,
         "servers": 5,
         "tracks": 8,
         "cars": 31,
-        "active_days": 118,
+        "active_days": 119,
         "first_activity": "2026-06-04",
-        "last_activity": "2026-12-09"
+        "last_activity": "2026-12-10"
     },
     "activity_by_date": [
         {
@@ -1201,6 +1201,15 @@
             "servers": 1,
             "tracks": 1,
             "entries": 0
+        },
+        {
+            "date": "2026-12-10",
+            "sessions": 1,
+            "drivers": 1,
+            "laps": 10,
+            "servers": 1,
+            "tracks": 1,
+            "entries": 1
         }
     ],
     "activity_by_server": [
@@ -1236,13 +1245,13 @@
         },
         {
             "server_name": "Brands Hatch",
-            "sessions": 219,
-            "drivers": 114,
-            "laps": 2000,
+            "sessions": 220,
+            "drivers": 115,
+            "laps": 2010,
             "tracks": 5,
-            "entries": 230,
+            "entries": 231,
             "first_seen": "2026-06-18 22:16:39",
-            "last_seen": "2026-12-08 23:02:19"
+            "last_seen": "2026-12-10 12:30:38"
         },
         {
             "server_name": "ABOBA RACING Nordschleife GP /VOLGA-RUS/",
@@ -1291,14 +1300,14 @@
         },
         {
             "track": "brands_hatch",
-            "sessions": 179,
-            "drivers": 95,
-            "laps": 1768,
+            "sessions": 180,
+            "drivers": 96,
+            "laps": 1778,
             "servers": 1,
-            "entries": 198,
+            "entries": 199,
             "best_lap": 83802,
             "best_driver": "Isaac Melvatron",
-            "last_seen": "2026-12-08 23:02:19"
+            "last_seen": "2026-12-10 12:30:38"
         },
         {
             "track": "nurburgring_24h",
@@ -1355,9 +1364,9 @@
         },
         {
             "session_type": "Qualifying",
-            "sessions": 438,
-            "entries": 1360,
-            "drivers": 964,
+            "sessions": 439,
+            "entries": 1361,
+            "drivers": 965,
             "best_lap": 84185
         },
         {
@@ -1546,6 +1555,15 @@
             "best_lap": 84185
         },
         {
+            "car_model": 3,
+            "car_name": "Audi R8 LMS",
+            "entries": 23,
+            "sessions": 23,
+            "drivers": 13,
+            "tracks": 4,
+            "best_lap": 92900
+        },
+        {
             "car_model": 24,
             "car_name": "Ferrari 488 GT3 Evo 2020",
             "entries": 23,
@@ -1553,15 +1571,6 @@
             "drivers": 13,
             "tracks": 4,
             "best_lap": 95692
-        },
-        {
-            "car_model": 3,
-            "car_name": "Audi R8 LMS",
-            "entries": 22,
-            "sessions": 22,
-            "drivers": 12,
-            "tracks": 3,
-            "best_lap": 95802
         },
         {
             "car_model": 0,
@@ -2236,7 +2245,7 @@
             "weekday_number": 4,
             "weekday": "Thursday",
             "hour": 12,
-            "sessions": 2,
+            "sessions": 3,
             "servers": 2,
             "tracks": 2
         },
@@ -2882,6 +2891,18 @@
         }
     ],
     "activity_detail": [
+        {
+            "date": "2026-12-10",
+            "server_name": "Brands Hatch",
+            "track": "brands_hatch",
+            "session_type": "Qualifying",
+            "sessions": 1,
+            "entries": 1,
+            "drivers": 1,
+            "laps": 10,
+            "best_lap": 92900,
+            "best_driver": "Nikita Makarov"
+        },
         {
             "date": "2026-12-08",
             "server_name": "Brands Hatch",
@@ -7533,6 +7554,18 @@
             "first_seen": "2026-12-06 23:22:09",
             "last_seen": "2026-12-06 23:22:09",
             "days_since_last_seen": 4,
+            "active": true,
+            "sessions_count": 1,
+            "tracks_count": 1,
+            "servers_count": 1,
+            "cars_count": 1,
+            "entries_count": 1
+        },
+        {
+            "driver": "Nikita Makarov",
+            "first_seen": "2026-12-10 12:30:38",
+            "last_seen": "2026-12-10 12:30:38",
+            "days_since_last_seen": 0,
             "active": true,
             "sessions_count": 1,
             "tracks_count": 1,
@@ -26377,6 +26410,26 @@
             "favorite_track": "brands_hatch",
             "favorite_car_model": 32,
             "favorite_car_name": "Ferrari 296 GT3"
+        },
+        {
+            "driver": "Nikita Makarov",
+            "active": true,
+            "first_seen": "2026-12-10 12:30:38",
+            "last_seen": "2026-12-10 12:30:38",
+            "days_since_last_seen": 0,
+            "sessions_count": 1,
+            "tracks_count": 1,
+            "servers_count": 1,
+            "cars_count": 1,
+            "entries_count": 1,
+            "best_lap": 92900,
+            "best_track": "brands_hatch",
+            "best_session": "Qualifying",
+            "best_car_model": 3,
+            "best_car_name": "Audi R8 LMS",
+            "favorite_track": "brands_hatch",
+            "favorite_car_model": 3,
+            "favorite_car_name": "Audi R8 LMS"
         },
         {
             "driver": "Andrei D1ver",
@@ -58401,6 +58454,68 @@
                     "session": "Qualifying",
                     "entries": 1,
                     "best_lap": 88355
+                }
+            ]
+        },
+        {
+            "driver": "Nikita Makarov",
+            "active": true,
+            "first_seen": "2026-12-10 12:30:38",
+            "last_seen": "2026-12-10 12:30:38",
+            "days_since_last_seen": 0,
+            "sessions_count": 1,
+            "tracks_count": 1,
+            "servers_count": 1,
+            "cars_count": 1,
+            "entries_count": 1,
+            "total_laps": 10,
+            "valid_laps": 2,
+            "invalid_laps": 8,
+            "best_lap": 92900,
+            "best_track": "brands_hatch",
+            "best_session": "Qualifying",
+            "best_car_model": 3,
+            "best_car_name": "Audi R8 LMS",
+            "favorite_track": "brands_hatch",
+            "favorite_car_model": 3,
+            "favorite_car_name": "Audi R8 LMS",
+            "track_bests": [
+                {
+                    "track": "brands_hatch",
+                    "best_lap": 92900,
+                    "sector1": 29797,
+                    "sector2": 23612,
+                    "sector3": 39210,
+                    "car_model": 3,
+                    "car_name": "Audi R8 LMS",
+                    "session": "Qualifying",
+                    "server_name": "Brands Hatch",
+                    "session_date": "2026-12-10 12:30:38"
+                }
+            ],
+            "car_usage": [
+                {
+                    "car_model": 3,
+                    "car_name": "Audi R8 LMS",
+                    "entries": 1,
+                    "tracks": 1,
+                    "best_lap": 92900,
+                    "best_track": "brands_hatch"
+                }
+            ],
+            "server_usage": [
+                {
+                    "server_name": "Brands Hatch",
+                    "entries": 1,
+                    "tracks": 1,
+                    "last_seen": "2026-12-10 12:30:38"
+                }
+            ],
+            "session_types": [
+                {
+                    "session": "Qualifying",
+                    "entries": 1,
+                    "best_lap": 92900
                 }
             ]
         },
@@ -160670,6 +160785,16 @@
             "avg_lap": 92418
         },
         {
+            "car_model": 3,
+            "car_name": "Audi R8 LMS",
+            "drivers": 1,
+            "entries": 1,
+            "best_lap": 92900,
+            "best_driver": "Nikita Makarov",
+            "best_track": "brands_hatch",
+            "avg_lap": 92900
+        },
+        {
             "car_model": 15,
             "car_name": "Lexus RC F GT3",
             "drivers": 2,
@@ -160962,6 +161087,16 @@
             "avg_lap": 115372
         },
         {
+            "car_model": 3,
+            "car_name": "Audi R8 LMS",
+            "drivers": 13,
+            "entries": 23,
+            "best_lap": 92900,
+            "best_driver": "Nikita Makarov",
+            "best_track": "brands_hatch",
+            "avg_lap": 129317
+        },
+        {
             "car_model": 31,
             "car_name": "Audi R8 LMS GT3 Evo II",
             "drivers": 28,
@@ -160980,16 +161115,6 @@
             "best_driver": "Dave Dee",
             "best_track": "zolder",
             "avg_lap": 148635
-        },
-        {
-            "car_model": 3,
-            "car_name": "Audi R8 LMS",
-            "drivers": 12,
-            "entries": 22,
-            "best_lap": 95802,
-            "best_driver": "Chris Levin",
-            "best_track": "zolder",
-            "avg_lap": 130972
         },
         {
             "car_model": 5,
@@ -161462,6 +161587,26 @@
             "servers_count": 1,
             "first_seen": "2026-12-03 20:57:18",
             "last_seen": "2026-12-03 20:57:18"
+        },
+        {
+            "driver": "Nikita Makarov",
+            "safety_score": 54.0,
+            "grade": "D",
+            "confidence": "very_low",
+            "total_laps": 10,
+            "valid_laps": 2,
+            "invalid_laps": 8,
+            "valid_lap_ratio": 0.2,
+            "penalties_count": 0,
+            "post_race_penalties_count": 0,
+            "invalid_laps_per_100": 80.0,
+            "penalties_per_100": 0.0,
+            "post_race_penalties_per_100": 0.0,
+            "sessions_count": 1,
+            "tracks_count": 1,
+            "servers_count": 1,
+            "first_seen": "2026-12-10 12:30:38",
+            "last_seen": "2026-12-10 12:30:38"
         },
         {
             "driver": "Cornell Qabristanski",
@@ -183824,6 +183969,26 @@
             "servers_count": 1,
             "first_seen": "2026-07-08 20:14:35",
             "last_seen": "2026-07-08 20:44:00"
+        },
+        {
+            "driver": "Nikita Makarov",
+            "safety_score": 54.0,
+            "grade": "D",
+            "confidence": "very_low",
+            "total_laps": 10,
+            "valid_laps": 2,
+            "invalid_laps": 8,
+            "valid_lap_ratio": 0.2,
+            "penalties_count": 0,
+            "post_race_penalties_count": 0,
+            "invalid_laps_per_100": 80.0,
+            "penalties_per_100": 0.0,
+            "post_race_penalties_per_100": 0.0,
+            "sessions_count": 1,
+            "tracks_count": 1,
+            "servers_count": 1,
+            "first_seen": "2026-12-10 12:30:38",
+            "last_seen": "2026-12-10 12:30:38"
         },
         {
             "driver": "rea py",
