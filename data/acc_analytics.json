@@ -1,8 +1,8 @@
 {
     "meta": {
-        "generated_at": "2026-12-11 17:39:49",
+        "generated_at": "2026-12-11 18:39:49",
         "activity_window_days": 90,
-        "active_cutoff": "2026-09-12 17:39:49",
+        "active_cutoff": "2026-09-12 18:39:49",
         "data_source": "SQLite",
         "safety_model": "v1_5_laps_penalties_clean_mileage_bonus_legend_ladder",
         "excluded_server_name_parts": [
@@ -26,8 +26,8 @@
         "servers_total": 5,
         "tracks_total": 8,
         "sessions_total": 1631,
-        "sessions_last_7_days": 29,
-        "new_drivers_last_7_days": 13,
+        "sessions_last_7_days": 28,
+        "new_drivers_last_7_days": 11,
         "lap_entries_total": 3179,
         "cars_total": 31,
         "safety_laps_total": 24528,
@@ -161269,6 +161269,26 @@
             "last_seen": "2026-09-15 17:40:05"
         },
         {
+            "driver": "Igor Shakhalay",
+            "safety_score": 80.0,
+            "grade": "B",
+            "confidence": "very_low",
+            "total_laps": 3,
+            "valid_laps": 2,
+            "invalid_laps": 1,
+            "valid_lap_ratio": 0.667,
+            "penalties_count": 0,
+            "post_race_penalties_count": 0,
+            "invalid_laps_per_100": 33.33,
+            "penalties_per_100": 0.0,
+            "post_race_penalties_per_100": 0.0,
+            "sessions_count": 1,
+            "tracks_count": 1,
+            "servers_count": 1,
+            "first_seen": "2026-09-13 07:45:51",
+            "last_seen": "2026-09-13 07:45:51"
+        },
+        {
             "driver": "traffi kross",
             "safety_score": 78.6,
             "grade": "B",
@@ -161427,26 +161447,6 @@
             "servers_count": 1,
             "first_seen": "2026-12-04 18:16:15",
             "last_seen": "2026-12-04 18:50:02"
-        },
-        {
-            "driver": "Igor Shakhalay",
-            "safety_score": 69.3,
-            "grade": "C",
-            "confidence": "very_low",
-            "total_laps": 11,
-            "valid_laps": 5,
-            "invalid_laps": 6,
-            "valid_lap_ratio": 0.455,
-            "penalties_count": 0,
-            "post_race_penalties_count": 0,
-            "invalid_laps_per_100": 54.55,
-            "penalties_per_100": 0.0,
-            "post_race_penalties_per_100": 0.0,
-            "sessions_count": 2,
-            "tracks_count": 1,
-            "servers_count": 1,
-            "first_seen": "2026-09-12 17:44:59",
-            "last_seen": "2026-09-13 07:45:51"
         },
         {
             "driver": "Akio Kholmukhamedov",
