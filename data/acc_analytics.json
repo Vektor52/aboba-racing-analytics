@@ -1,8 +1,8 @@
 {
     "meta": {
-        "generated_at": "2026-12-11 18:39:49",
+        "generated_at": "2026-12-11 19:39:49",
         "activity_window_days": 90,
-        "active_cutoff": "2026-09-12 18:39:49",
+        "active_cutoff": "2026-09-12 19:39:49",
         "data_source": "SQLite",
         "safety_model": "v1_5_laps_penalties_clean_mileage_bonus_legend_ladder",
         "excluded_server_name_parts": [
@@ -25,16 +25,16 @@
         "drivers_inactive": 1530,
         "servers_total": 5,
         "tracks_total": 8,
-        "sessions_total": 1631,
-        "sessions_last_7_days": 28,
-        "new_drivers_last_7_days": 11,
+        "sessions_total": 1632,
+        "sessions_last_7_days": 26,
+        "new_drivers_last_7_days": 10,
         "lap_entries_total": 3179,
         "cars_total": 31,
-        "safety_laps_total": 24528,
+        "safety_laps_total": 24529,
         "safety_penalties_total": 709,
         "trusted_drivers_total": 0,
         "risky_drivers_total": 0,
-        "last_activity": "2026-12-10 12:30:38",
+        "last_activity": "2026-12-11 18:44:08",
         "top_track": "spa",
         "top_track_sessions": 629,
         "top_car_model": 35,
@@ -58,10 +58,10 @@
         },
         {
             "server_name": "Brands Hatch",
-            "sessions_count": 220,
+            "sessions_count": 221,
             "tracks_count": 5,
             "first_seen": "2026-06-18 22:16:39",
-            "last_seen": "2026-12-10 12:30:38"
+            "last_seen": "2026-12-11 18:44:08"
         },
         {
             "server_name": "MONZA",
@@ -87,9 +87,9 @@
         },
         {
             "track": "brands_hatch",
-            "sessions_count": 180,
+            "sessions_count": 181,
             "first_seen": "2026-06-21 20:49:40",
-            "last_seen": "2026-12-10 12:30:38"
+            "last_seen": "2026-12-11 18:44:08"
         },
         {
             "track": "cota",
@@ -129,15 +129,15 @@
         }
     ],
     "activity_summary": {
-        "sessions": 1631,
+        "sessions": 1632,
         "drivers": 226,
-        "laps": 24528,
+        "laps": 24529,
         "servers": 5,
         "tracks": 8,
         "cars": 31,
-        "active_days": 119,
+        "active_days": 120,
         "first_activity": "2026-06-04",
-        "last_activity": "2026-12-10"
+        "last_activity": "2026-12-11"
     },
     "activity_by_date": [
         {
@@ -1210,6 +1210,15 @@
             "servers": 1,
             "tracks": 1,
             "entries": 1
+        },
+        {
+            "date": "2026-12-11",
+            "sessions": 1,
+            "drivers": 0,
+            "laps": 1,
+            "servers": 1,
+            "tracks": 1,
+            "entries": 0
         }
     ],
     "activity_by_server": [
@@ -1245,13 +1254,13 @@
         },
         {
             "server_name": "Brands Hatch",
-            "sessions": 220,
+            "sessions": 221,
             "drivers": 115,
-            "laps": 2010,
+            "laps": 2011,
             "tracks": 5,
             "entries": 231,
             "first_seen": "2026-06-18 22:16:39",
-            "last_seen": "2026-12-10 12:30:38"
+            "last_seen": "2026-12-11 18:44:08"
         },
         {
             "server_name": "ABOBA RACING Nordschleife GP /VOLGA-RUS/",
@@ -1300,14 +1309,14 @@
         },
         {
             "track": "brands_hatch",
-            "sessions": 180,
+            "sessions": 181,
             "drivers": 96,
-            "laps": 1778,
+            "laps": 1779,
             "servers": 1,
             "entries": 199,
             "best_lap": 83802,
             "best_driver": "Isaac Melvatron",
-            "last_seen": "2026-12-10 12:30:38"
+            "last_seen": "2026-12-11 18:44:08"
         },
         {
             "track": "nurburgring_24h",
@@ -2589,9 +2598,9 @@
             "weekday_number": 5,
             "weekday": "Friday",
             "hour": 18,
-            "sessions": 10,
+            "sessions": 11,
             "servers": 5,
-            "tracks": 5
+            "tracks": 6
         },
         {
             "weekday_number": 6,
@@ -161709,6 +161718,26 @@
             "last_seen": "2026-12-07 18:55:58"
         },
         {
+            "driver": "Vasiliy Aminev",
+            "safety_score": 40.0,
+            "grade": "D",
+            "confidence": "very_low",
+            "total_laps": 1,
+            "valid_laps": 0,
+            "invalid_laps": 1,
+            "valid_lap_ratio": 0.0,
+            "penalties_count": 0,
+            "post_race_penalties_count": 0,
+            "invalid_laps_per_100": 100.0,
+            "penalties_per_100": 0.0,
+            "post_race_penalties_per_100": 0.0,
+            "sessions_count": 1,
+            "tracks_count": 1,
+            "servers_count": 1,
+            "first_seen": "2026-12-11 18:44:08",
+            "last_seen": "2026-12-11 18:44:08"
+        },
+        {
             "driver": "Ekaterina Brysina",
             "safety_score": 0.0,
             "grade": "D",
@@ -194269,6 +194298,26 @@
             "servers_count": 1,
             "first_seen": "2026-07-06 16:54:53",
             "last_seen": "2026-07-06 16:54:53"
+        },
+        {
+            "driver": "Vasiliy Aminev",
+            "safety_score": 40.0,
+            "grade": "D",
+            "confidence": "very_low",
+            "total_laps": 1,
+            "valid_laps": 0,
+            "invalid_laps": 1,
+            "valid_lap_ratio": 0.0,
+            "penalties_count": 0,
+            "post_race_penalties_count": 0,
+            "invalid_laps_per_100": 100.0,
+            "penalties_per_100": 0.0,
+            "post_race_penalties_per_100": 0.0,
+            "sessions_count": 1,
+            "tracks_count": 1,
+            "servers_count": 1,
+            "first_seen": "2026-12-11 18:44:08",
+            "last_seen": "2026-12-11 18:44:08"
         },
         {
             "driver": "Vedran  32",
