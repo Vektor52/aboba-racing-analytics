@@ -1,8 +1,8 @@
 {
     "meta": {
-        "generated_at": "2026-12-12 07:39:49",
+        "generated_at": "2026-12-12 08:39:49",
         "activity_window_days": 90,
-        "active_cutoff": "2026-09-13 07:39:49",
+        "active_cutoff": "2026-09-13 08:39:49",
         "data_source": "SQLite",
         "safety_model": "v1_5_laps_penalties_clean_mileage_bonus_legend_ladder",
         "excluded_server_name_parts": [
@@ -21,8 +21,8 @@
     },
     "site_stats": {
         "drivers_total": 1552,
-        "drivers_active": 22,
-        "drivers_inactive": 1530,
+        "drivers_active": 21,
+        "drivers_inactive": 1531,
         "servers_total": 5,
         "tracks_total": 8,
         "sessions_total": 1632,
@@ -7511,18 +7511,6 @@
             "entries_count": 1
         },
         {
-            "driver": "Igor Shakhalay",
-            "first_seen": "2026-09-12 17:44:59",
-            "last_seen": "2026-09-13 07:45:51",
-            "days_since_last_seen": 90,
-            "active": true,
-            "sessions_count": 2,
-            "tracks_count": 1,
-            "servers_count": 1,
-            "cars_count": 1,
-            "entries_count": 2
-        },
-        {
             "driver": "Ilya Zalupin",
             "first_seen": "2026-11-29 12:34:27",
             "last_seen": "2026-11-29 12:34:27",
@@ -14601,6 +14589,18 @@
             "servers_count": 1,
             "cars_count": 1,
             "entries_count": 1
+        },
+        {
+            "driver": "Igor Shakhalay",
+            "first_seen": "2026-09-12 17:44:59",
+            "last_seen": "2026-09-13 07:45:51",
+            "days_since_last_seen": 90,
+            "active": false,
+            "sessions_count": 2,
+            "tracks_count": 1,
+            "servers_count": 1,
+            "cars_count": 1,
+            "entries_count": 2
         },
         {
             "driver": "Igor Turkot",
@@ -26341,26 +26341,6 @@
             "favorite_car_name": "AMR V8 Vantage (2019)"
         },
         {
-            "driver": "Igor Shakhalay",
-            "active": true,
-            "first_seen": "2026-09-12 17:44:59",
-            "last_seen": "2026-09-13 07:45:51",
-            "days_since_last_seen": 90,
-            "sessions_count": 2,
-            "tracks_count": 1,
-            "servers_count": 1,
-            "cars_count": 1,
-            "entries_count": 2,
-            "best_lap": 87055,
-            "best_track": "brands_hatch",
-            "best_session": "Qualifying",
-            "best_car_model": 14,
-            "best_car_name": "Jaguar G3",
-            "favorite_track": "brands_hatch",
-            "favorite_car_model": 14,
-            "favorite_car_name": "Jaguar G3"
-        },
-        {
             "driver": "Artem Sodon [R.S.K.]",
             "active": true,
             "first_seen": "2026-12-08 22:35:05",
@@ -27079,6 +27059,26 @@
             "favorite_track": "brands_hatch",
             "favorite_car_model": 20,
             "favorite_car_name": "AMR V8 Vantage (2019)"
+        },
+        {
+            "driver": "Igor Shakhalay",
+            "active": false,
+            "first_seen": "2026-09-12 17:44:59",
+            "last_seen": "2026-09-13 07:45:51",
+            "days_since_last_seen": 90,
+            "sessions_count": 2,
+            "tracks_count": 1,
+            "servers_count": 1,
+            "cars_count": 1,
+            "entries_count": 2,
+            "best_lap": 87055,
+            "best_track": "brands_hatch",
+            "best_session": "Qualifying",
+            "best_car_model": 14,
+            "best_car_name": "Jaguar G3",
+            "favorite_track": "brands_hatch",
+            "favorite_car_model": 14,
+            "favorite_car_name": "Jaguar G3"
         },
         {
             "driver": "Anton Khitrov",
@@ -58135,68 +58135,6 @@
                     "session": "Qualifying",
                     "entries": 1,
                     "best_lap": 113022
-                }
-            ]
-        },
-        {
-            "driver": "Igor Shakhalay",
-            "active": true,
-            "first_seen": "2026-09-12 17:44:59",
-            "last_seen": "2026-09-13 07:45:51",
-            "days_since_last_seen": 90,
-            "sessions_count": 2,
-            "tracks_count": 1,
-            "servers_count": 1,
-            "cars_count": 1,
-            "entries_count": 2,
-            "total_laps": 11,
-            "valid_laps": 5,
-            "invalid_laps": 6,
-            "best_lap": 87055,
-            "best_track": "brands_hatch",
-            "best_session": "Qualifying",
-            "best_car_model": 14,
-            "best_car_name": "Jaguar G3",
-            "favorite_track": "brands_hatch",
-            "favorite_car_model": 14,
-            "favorite_car_name": "Jaguar G3",
-            "track_bests": [
-                {
-                    "track": "brands_hatch",
-                    "best_lap": 87055,
-                    "sector1": 28110,
-                    "sector2": 22692,
-                    "sector3": 36245,
-                    "car_model": 14,
-                    "car_name": "Jaguar G3",
-                    "session": "Qualifying",
-                    "server_name": "Brands Hatch",
-                    "session_date": "2026-09-12 17:44:59"
-                }
-            ],
-            "car_usage": [
-                {
-                    "car_model": 14,
-                    "car_name": "Jaguar G3",
-                    "entries": 2,
-                    "tracks": 1,
-                    "best_lap": 87055,
-                    "best_track": "brands_hatch"
-                }
-            ],
-            "server_usage": [
-                {
-                    "server_name": "Brands Hatch",
-                    "entries": 2,
-                    "tracks": 1,
-                    "last_seen": "2026-09-13 07:45:51"
-                }
-            ],
-            "session_types": [
-                {
-                    "session": "Qualifying",
-                    "entries": 2,
-                    "best_lap": 87055
                 }
             ]
         },
@@ -97620,6 +97558,68 @@
                     "session": "Qualifying",
                     "entries": 1,
                     "best_lap": 112702
+                }
+            ]
+        },
+        {
+            "driver": "Igor Shakhalay",
+            "active": false,
+            "first_seen": "2026-09-12 17:44:59",
+            "last_seen": "2026-09-13 07:45:51",
+            "days_since_last_seen": 90,
+            "sessions_count": 2,
+            "tracks_count": 1,
+            "servers_count": 1,
+            "cars_count": 1,
+            "entries_count": 2,
+            "total_laps": 11,
+            "valid_laps": 5,
+            "invalid_laps": 6,
+            "best_lap": 87055,
+            "best_track": "brands_hatch",
+            "best_session": "Qualifying",
+            "best_car_model": 14,
+            "best_car_name": "Jaguar G3",
+            "favorite_track": "brands_hatch",
+            "favorite_car_model": 14,
+            "favorite_car_name": "Jaguar G3",
+            "track_bests": [
+                {
+                    "track": "brands_hatch",
+                    "best_lap": 87055,
+                    "sector1": 28110,
+                    "sector2": 22692,
+                    "sector3": 36245,
+                    "car_model": 14,
+                    "car_name": "Jaguar G3",
+                    "session": "Qualifying",
+                    "server_name": "Brands Hatch",
+                    "session_date": "2026-09-12 17:44:59"
+                }
+            ],
+            "car_usage": [
+                {
+                    "car_model": 14,
+                    "car_name": "Jaguar G3",
+                    "entries": 2,
+                    "tracks": 1,
+                    "best_lap": 87055,
+                    "best_track": "brands_hatch"
+                }
+            ],
+            "server_usage": [
+                {
+                    "server_name": "Brands Hatch",
+                    "entries": 2,
+                    "tracks": 1,
+                    "last_seen": "2026-09-13 07:45:51"
+                }
+            ],
+            "session_types": [
+                {
+                    "session": "Qualifying",
+                    "entries": 2,
+                    "best_lap": 87055
                 }
             ]
         },
@@ -160734,16 +160734,6 @@
             "avg_lap": 95737
         },
         {
-            "car_model": 14,
-            "car_name": "Jaguar G3",
-            "drivers": 2,
-            "entries": 4,
-            "best_lap": 87055,
-            "best_driver": "Igor Shakhalay",
-            "best_track": "brands_hatch",
-            "avg_lap": 97623
-        },
-        {
             "car_model": 23,
             "car_name": "Porsche 911 II GT3 R (2019)",
             "drivers": 1,
@@ -160832,6 +160822,16 @@
             "best_driver": "Ekaterina Brysina",
             "best_track": "zolder",
             "avg_lap": 127129
+        },
+        {
+            "car_model": 14,
+            "car_name": "Jaguar G3",
+            "drivers": 1,
+            "entries": 2,
+            "best_lap": 98220,
+            "best_driver": "Ekaterina Brysina",
+            "best_track": "zolder",
+            "avg_lap": 107338
         },
         {
             "car_model": 31,
@@ -161276,26 +161276,6 @@
             "servers_count": 1,
             "first_seen": "2026-09-15 17:40:05",
             "last_seen": "2026-09-15 17:40:05"
-        },
-        {
-            "driver": "Igor Shakhalay",
-            "safety_score": 80.0,
-            "grade": "B",
-            "confidence": "very_low",
-            "total_laps": 3,
-            "valid_laps": 2,
-            "invalid_laps": 1,
-            "valid_lap_ratio": 0.667,
-            "penalties_count": 0,
-            "post_race_penalties_count": 0,
-            "invalid_laps_per_100": 33.33,
-            "penalties_per_100": 0.0,
-            "post_race_penalties_per_100": 0.0,
-            "sessions_count": 1,
-            "tracks_count": 1,
-            "servers_count": 1,
-            "first_seen": "2026-09-13 07:45:51",
-            "last_seen": "2026-09-13 07:45:51"
         },
         {
             "driver": "traffi kross",
