@@ -1,8 +1,8 @@
 {
     "meta": {
-        "generated_at": "2026-12-14 17:39:49",
+        "generated_at": "2026-12-14 18:39:49",
         "activity_window_days": 90,
-        "active_cutoff": "2026-09-15 17:39:49",
+        "active_cutoff": "2026-09-15 18:39:49",
         "data_source": "SQLite",
         "safety_model": "v1_5_laps_penalties_clean_mileage_bonus_legend_ladder",
         "excluded_server_name_parts": [
@@ -21,8 +21,8 @@
     },
     "site_stats": {
         "drivers_total": 1556,
-        "drivers_active": 24,
-        "drivers_inactive": 1532,
+        "drivers_active": 23,
+        "drivers_inactive": 1533,
         "servers_total": 5,
         "tracks_total": 8,
         "sessions_total": 1636,
@@ -39,7 +39,7 @@
         "top_track_sessions": 632,
         "top_car_model": 35,
         "top_car_name": "McLaren 720S GT3 Evo 2023",
-        "top_car_entries": 206
+        "top_car_entries": 203
     },
     "servers": [
         {
@@ -7472,18 +7472,6 @@
             "entries_count": 1
         },
         {
-            "driver": "Andrei D1ver",
-            "first_seen": "2026-07-12 16:47:09",
-            "last_seen": "2026-09-15 17:40:05",
-            "days_since_last_seen": 90,
-            "active": true,
-            "sessions_count": 9,
-            "tracks_count": 4,
-            "servers_count": 4,
-            "cars_count": 4,
-            "entries_count": 9
-        },
-        {
             "driver": "Artem Sodon [R.S.K.]",
             "first_seen": "2026-12-08 22:35:05",
             "last_seen": "2026-12-08 23:00:42",
@@ -8994,6 +8982,18 @@
             "servers_count": 1,
             "cars_count": 1,
             "entries_count": 2
+        },
+        {
+            "driver": "Andrei D1ver",
+            "first_seen": "2026-07-12 16:47:09",
+            "last_seen": "2026-09-15 17:40:05",
+            "days_since_last_seen": 90,
+            "active": false,
+            "sessions_count": 9,
+            "tracks_count": 4,
+            "servers_count": 4,
+            "cars_count": 4,
+            "entries_count": 9
         },
         {
             "driver": "ANDRES TIMUR",
@@ -26514,26 +26514,6 @@
             "favorite_car_name": "Audi R8 LMS"
         },
         {
-            "driver": "Andrei D1ver",
-            "active": true,
-            "first_seen": "2026-07-12 16:47:09",
-            "last_seen": "2026-09-15 17:40:05",
-            "days_since_last_seen": 90,
-            "sessions_count": 9,
-            "tracks_count": 4,
-            "servers_count": 4,
-            "cars_count": 4,
-            "entries_count": 9,
-            "best_lap": 93507,
-            "best_track": "zolder",
-            "best_session": "R2",
-            "best_car_model": 32,
-            "best_car_name": "Ferrari 296 GT3",
-            "favorite_track": "zolder",
-            "favorite_car_model": 32,
-            "favorite_car_name": "Ferrari 296 GT3"
-        },
-        {
             "driver": "pier bonato",
             "active": true,
             "first_seen": "2026-12-07 16:34:55",
@@ -29932,6 +29912,26 @@
             "favorite_track": "zolder",
             "favorite_car_model": 35,
             "favorite_car_name": "McLaren 720S GT3 Evo 2023"
+        },
+        {
+            "driver": "Andrei D1ver",
+            "active": false,
+            "first_seen": "2026-07-12 16:47:09",
+            "last_seen": "2026-09-15 17:40:05",
+            "days_since_last_seen": 90,
+            "sessions_count": 9,
+            "tracks_count": 4,
+            "servers_count": 4,
+            "cars_count": 4,
+            "entries_count": 9,
+            "best_lap": 93507,
+            "best_track": "zolder",
+            "best_session": "R2",
+            "best_car_model": 32,
+            "best_car_name": "Ferrari 296 GT3",
+            "favorite_track": "zolder",
+            "favorite_car_model": 32,
+            "favorite_car_name": "Ferrari 296 GT3"
         },
         {
             "driver": "Hank Strongman",
@@ -57580,156 +57580,6 @@
             ]
         },
         {
-            "driver": "Andrei D1ver",
-            "active": true,
-            "first_seen": "2026-07-12 16:47:09",
-            "last_seen": "2026-09-15 17:40:05",
-            "days_since_last_seen": 90,
-            "sessions_count": 9,
-            "tracks_count": 4,
-            "servers_count": 4,
-            "cars_count": 4,
-            "entries_count": 9,
-            "total_laps": 64,
-            "valid_laps": 23,
-            "invalid_laps": 41,
-            "best_lap": 93507,
-            "best_track": "zolder",
-            "best_session": "R2",
-            "best_car_model": 32,
-            "best_car_name": "Ferrari 296 GT3",
-            "favorite_track": "zolder",
-            "favorite_car_model": 32,
-            "favorite_car_name": "Ferrari 296 GT3",
-            "track_bests": [
-                {
-                    "track": "barcelona",
-                    "best_lap": 109012,
-                    "sector1": 30727,
-                    "sector2": 41620,
-                    "sector3": 36665,
-                    "car_model": 31,
-                    "car_name": "Audi R8 LMS GT3 Evo II",
-                    "session": "Qualifying",
-                    "server_name": "ABOBA RACING BARCELONA /VOLGA-RUS/",
-                    "session_date": "2026-09-15 17:40:05"
-                },
-                {
-                    "track": "monza",
-                    "best_lap": 113300,
-                    "sector1": 36790,
-                    "sector2": 39807,
-                    "sector3": 36702,
-                    "car_model": 25,
-                    "car_name": "Mercedes-AMG GT3 2020",
-                    "session": "Qualifying",
-                    "server_name": "MONZA",
-                    "session_date": "2026-07-21 15:13:58"
-                },
-                {
-                    "track": "spa",
-                    "best_lap": 143485,
-                    "sector1": 42205,
-                    "sector2": 63945,
-                    "sector3": 37335,
-                    "car_model": 35,
-                    "car_name": "McLaren 720S GT3 Evo 2023",
-                    "session": "R1",
-                    "server_name": "SPA",
-                    "session_date": "2026-07-25 22:07:56"
-                },
-                {
-                    "track": "zolder",
-                    "best_lap": 93507,
-                    "sector1": 31475,
-                    "sector2": 30670,
-                    "sector3": 30897,
-                    "car_model": 32,
-                    "car_name": "Ferrari 296 GT3",
-                    "session": "R2",
-                    "server_name": "ZOLDER",
-                    "session_date": "2026-07-17 23:47:07"
-                }
-            ],
-            "car_usage": [
-                {
-                    "car_model": 32,
-                    "car_name": "Ferrari 296 GT3",
-                    "entries": 4,
-                    "tracks": 2,
-                    "best_lap": 93507,
-                    "best_track": "zolder"
-                },
-                {
-                    "car_model": 35,
-                    "car_name": "McLaren 720S GT3 Evo 2023",
-                    "entries": 3,
-                    "tracks": 2,
-                    "best_lap": 93717,
-                    "best_track": "zolder"
-                },
-                {
-                    "car_model": 31,
-                    "car_name": "Audi R8 LMS GT3 Evo II",
-                    "entries": 1,
-                    "tracks": 1,
-                    "best_lap": 109012,
-                    "best_track": "barcelona"
-                },
-                {
-                    "car_model": 25,
-                    "car_name": "Mercedes-AMG GT3 2020",
-                    "entries": 1,
-                    "tracks": 1,
-                    "best_lap": 113300,
-                    "best_track": "monza"
-                }
-            ],
-            "server_usage": [
-                {
-                    "server_name": "ZOLDER",
-                    "entries": 5,
-                    "tracks": 1,
-                    "last_seen": "2026-07-18 00:39:36"
-                },
-                {
-                    "server_name": "SPA",
-                    "entries": 2,
-                    "tracks": 1,
-                    "last_seen": "2026-07-25 22:07:56"
-                },
-                {
-                    "server_name": "ABOBA RACING BARCELONA /VOLGA-RUS/",
-                    "entries": 1,
-                    "tracks": 1,
-                    "last_seen": "2026-09-15 17:40:05"
-                },
-                {
-                    "server_name": "MONZA",
-                    "entries": 1,
-                    "tracks": 1,
-                    "last_seen": "2026-07-21 15:13:58"
-                }
-            ],
-            "session_types": [
-                {
-                    "session": "Qualifying",
-                    "entries": 5,
-                    "best_lap": 94132
-                },
-                {
-                    "session": "R1",
-                    "entries": 3,
-                    "best_lap": 93717
-                },
-                {
-                    "session": "R2",
-                    "entries": 1,
-                    "best_lap": 93507
-                }
-            ]
-        },
-        {
             "driver": "Artem Sodon [R.S.K.]",
             "active": true,
             "first_seen": "2026-12-08 22:35:05",
@@ -66455,6 +66305,156 @@
                     "session": "Race",
                     "entries": 1,
                     "best_lap": 109265
+                }
+            ]
+        },
+        {
+            "driver": "Andrei D1ver",
+            "active": false,
+            "first_seen": "2026-07-12 16:47:09",
+            "last_seen": "2026-09-15 17:40:05",
+            "days_since_last_seen": 90,
+            "sessions_count": 9,
+            "tracks_count": 4,
+            "servers_count": 4,
+            "cars_count": 4,
+            "entries_count": 9,
+            "total_laps": 64,
+            "valid_laps": 23,
+            "invalid_laps": 41,
+            "best_lap": 93507,
+            "best_track": "zolder",
+            "best_session": "R2",
+            "best_car_model": 32,
+            "best_car_name": "Ferrari 296 GT3",
+            "favorite_track": "zolder",
+            "favorite_car_model": 32,
+            "favorite_car_name": "Ferrari 296 GT3",
+            "track_bests": [
+                {
+                    "track": "barcelona",
+                    "best_lap": 109012,
+                    "sector1": 30727,
+                    "sector2": 41620,
+                    "sector3": 36665,
+                    "car_model": 31,
+                    "car_name": "Audi R8 LMS GT3 Evo II",
+                    "session": "Qualifying",
+                    "server_name": "ABOBA RACING BARCELONA /VOLGA-RUS/",
+                    "session_date": "2026-09-15 17:40:05"
+                },
+                {
+                    "track": "monza",
+                    "best_lap": 113300,
+                    "sector1": 36790,
+                    "sector2": 39807,
+                    "sector3": 36702,
+                    "car_model": 25,
+                    "car_name": "Mercedes-AMG GT3 2020",
+                    "session": "Qualifying",
+                    "server_name": "MONZA",
+                    "session_date": "2026-07-21 15:13:58"
+                },
+                {
+                    "track": "spa",
+                    "best_lap": 143485,
+                    "sector1": 42205,
+                    "sector2": 63945,
+                    "sector3": 37335,
+                    "car_model": 35,
+                    "car_name": "McLaren 720S GT3 Evo 2023",
+                    "session": "R1",
+                    "server_name": "SPA",
+                    "session_date": "2026-07-25 22:07:56"
+                },
+                {
+                    "track": "zolder",
+                    "best_lap": 93507,
+                    "sector1": 31475,
+                    "sector2": 30670,
+                    "sector3": 30897,
+                    "car_model": 32,
+                    "car_name": "Ferrari 296 GT3",
+                    "session": "R2",
+                    "server_name": "ZOLDER",
+                    "session_date": "2026-07-17 23:47:07"
+                }
+            ],
+            "car_usage": [
+                {
+                    "car_model": 32,
+                    "car_name": "Ferrari 296 GT3",
+                    "entries": 4,
+                    "tracks": 2,
+                    "best_lap": 93507,
+                    "best_track": "zolder"
+                },
+                {
+                    "car_model": 35,
+                    "car_name": "McLaren 720S GT3 Evo 2023",
+                    "entries": 3,
+                    "tracks": 2,
+                    "best_lap": 93717,
+                    "best_track": "zolder"
+                },
+                {
+                    "car_model": 31,
+                    "car_name": "Audi R8 LMS GT3 Evo II",
+                    "entries": 1,
+                    "tracks": 1,
+                    "best_lap": 109012,
+                    "best_track": "barcelona"
+                },
+                {
+                    "car_model": 25,
+                    "car_name": "Mercedes-AMG GT3 2020",
+                    "entries": 1,
+                    "tracks": 1,
+                    "best_lap": 113300,
+                    "best_track": "monza"
+                }
+            ],
+            "server_usage": [
+                {
+                    "server_name": "ZOLDER",
+                    "entries": 5,
+                    "tracks": 1,
+                    "last_seen": "2026-07-18 00:39:36"
+                },
+                {
+                    "server_name": "SPA",
+                    "entries": 2,
+                    "tracks": 1,
+                    "last_seen": "2026-07-25 22:07:56"
+                },
+                {
+                    "server_name": "ABOBA RACING BARCELONA /VOLGA-RUS/",
+                    "entries": 1,
+                    "tracks": 1,
+                    "last_seen": "2026-09-15 17:40:05"
+                },
+                {
+                    "server_name": "MONZA",
+                    "entries": 1,
+                    "tracks": 1,
+                    "last_seen": "2026-07-21 15:13:58"
+                }
+            ],
+            "session_types": [
+                {
+                    "session": "Qualifying",
+                    "entries": 5,
+                    "best_lap": 94132
+                },
+                {
+                    "session": "R1",
+                    "entries": 3,
+                    "best_lap": 93717
+                },
+                {
+                    "session": "R2",
+                    "entries": 1,
+                    "best_lap": 93507
                 }
             ]
         },
@@ -161127,12 +161127,12 @@
         {
             "car_model": 35,
             "car_name": "McLaren 720S GT3 Evo 2023",
-            "drivers": 8,
-            "entries": 206,
+            "drivers": 7,
+            "entries": 203,
             "best_lap": 84940,
             "best_driver": "Ekaterina Brysina",
             "best_track": "brands_hatch",
-            "avg_lap": 115315
+            "avg_lap": 115387
         },
         {
             "car_model": 36,
@@ -161187,12 +161187,12 @@
         {
             "car_model": 32,
             "car_name": "Ferrari 296 GT3",
-            "drivers": 6,
-            "entries": 14,
+            "drivers": 5,
+            "entries": 10,
             "best_lap": 89220,
             "best_driver": "Petr Milyudin [R.S.K.]",
             "best_track": "brands_hatch",
-            "avg_lap": 134040
+            "avg_lap": 144859
         },
         {
             "car_model": 34,
@@ -161265,16 +161265,6 @@
             "avg_lap": 107338
         },
         {
-            "car_model": 31,
-            "car_name": "Audi R8 LMS GT3 Evo II",
-            "drivers": 1,
-            "entries": 1,
-            "best_lap": 109012,
-            "best_driver": "Andrei D1ver",
-            "best_track": "barcelona",
-            "avg_lap": 109012
-        },
-        {
             "car_model": 7,
             "car_name": "BMW M6 GT3",
             "drivers": 1,
@@ -161293,16 +161283,6 @@
             "best_driver": "Godfather Kazner",
             "best_track": "monza",
             "avg_lap": 113022
-        },
-        {
-            "car_model": 25,
-            "car_name": "Mercedes-AMG GT3 2020",
-            "drivers": 1,
-            "entries": 1,
-            "best_lap": 113300,
-            "best_driver": "Andrei D1ver",
-            "best_track": "monza",
-            "avg_lap": 113300
         },
         {
             "car_model": 6,
@@ -161687,26 +161667,6 @@
             "servers_count": 1,
             "first_seen": "2026-12-08 22:35:05",
             "last_seen": "2026-12-08 23:00:42"
-        },
-        {
-            "driver": "Andrei D1ver",
-            "safety_score": 80.0,
-            "grade": "B",
-            "confidence": "very_low",
-            "total_laps": 3,
-            "valid_laps": 2,
-            "invalid_laps": 1,
-            "valid_lap_ratio": 0.667,
-            "penalties_count": 0,
-            "post_race_penalties_count": 0,
-            "invalid_laps_per_100": 33.33,
-            "penalties_per_100": 0.0,
-            "post_race_penalties_per_100": 0.0,
-            "sessions_count": 1,
-            "tracks_count": 1,
-            "servers_count": 1,
-            "first_seen": "2026-09-15 17:40:05",
-            "last_seen": "2026-09-15 17:40:05"
         },
         {
             "driver": "traffi kross",
